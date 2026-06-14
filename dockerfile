@@ -10,9 +10,7 @@ RUN apt-get update && apt-get install -y \
     libsqlite3-dev \
     zip \
     unzip \
-    libzip-dev \
-    nodejs \
-    npm
+    libzip-dev
 
 # Clear cache
 RUN apt-get clean && rm -rf /var/lib/apt/lists/*
@@ -32,11 +30,8 @@ WORKDIR /var/www/html
 # Copy existing application directory contents
 COPY . /var/www/html
 
-# Install PHP dependencies (skip dev dependencies for production)
+# Install PHP dependencies
 RUN composer install --no-dev --optimize-autoloader --no-interaction
-
-# Install and build frontend assets (if using Vite)
-RUN npm install && npm run build || true
 
 # Create required directories
 RUN mkdir -p /var/www/html/storage/framework/cache \
@@ -48,7 +43,7 @@ RUN mkdir -p /var/www/html/storage/framework/cache \
 # Create SQLite database file
 RUN touch /var/www/html/database/database.sqlite
 
-# Create .env file for Render
+# Create .env file
 RUN echo "APP_NAME=\"Mzuzu Archdiocese\"" > /var/www/html/.env && \
     echo "APP_ENV=production" >> /var/www/html/.env && \
     echo "APP_DEBUG=false" >> /var/www/html/.env && \
@@ -63,9 +58,6 @@ RUN echo "APP_NAME=\"Mzuzu Archdiocese\"" > /var/www/html/.env && \
 # Generate app key
 RUN php artisan key:generate --force || true
 
-# Run migrations (if any)
-RUN php artisan migrate --force || true
-
 # Set permissions
 RUN chown -R www-data:www-data /var/www/html
 RUN chmod -R 777 /var/www/html/storage
@@ -74,13 +66,11 @@ RUN chmod -R 777 /var/www/html/database
 RUN chmod -R 755 /var/www/html/public
 RUN chmod 755 /var/www/html/public/index.php
 
-# Configure Apache to listen on port 10000 (Render requires this)
+# Configure Apache to listen on port 10000
 RUN sed -i 's/Listen 80/Listen 10000/g' /etc/apache2/ports.conf
-RUN sed -i 's/:80/:10000/g' /etc/apache2/sites-available/000-default.conf || true
 
 # Create Laravel virtual host configuration
-RUN cat > /etc/apache2/sites-available/laravel.conf <<EOF
-<VirtualHost *:10000>
+RUN echo '<VirtualHost *:10000>
     ServerName localhost
     DocumentRoot /var/www/html/public
     
@@ -90,15 +80,16 @@ RUN cat > /etc/apache2/sites-available/laravel.conf <<EOF
         Require all granted
     </Directory>
     
-    ErrorLog \${APACHE_LOG_DIR}/error.log
-    CustomLog \${APACHE_LOG_DIR}/access.log combined
-</VirtualHost>
-EOF
+    ErrorLog ${APACHE_LOG_DIR}/error.log
+    CustomLog ${APACHE_LOG_DIR}/access.log combined
+</VirtualHost>' > /etc/apache2/sites-available/laravel.conf
 
 # Enable the site
-RUN a2dissite 000-default.conf 2>/dev/null || true
+RUN a2dissite 000-default.conf
 RUN a2ensite laravel.conf
 
+# Expose port
 EXPOSE 10000
 
-CMD ["apache2-foreground"]
+# Start Apache (using full path to avoid PATH issues)
+CMD ["/usr/sbin/apache2ctl", "-D", "FOREGROUND"]
