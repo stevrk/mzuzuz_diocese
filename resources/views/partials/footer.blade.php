@@ -8,21 +8,20 @@
             <!-- Column 1: About & Logo -->
             <div>
                 <div class="flex items-center gap-3 mb-4">
-                    <div class="bg-white rounded-full p-2 shadow-lg">
-                        <img src="{{ asset('images/logo.png') }}" 
-                             onerror="this.src='https://placehold.co/60x60/0EA5E9/white?text=✝'"
-                             class="w-16 h-16 object-contain"
-                             alt="Diocese of Mzuzu Logo">
-                    </div>
-                    <div>
-                        <h3 class="font-serif font-bold text-xl">
-                            Mzuzu <span class="text-[#0EA5E9]">Archdiocese</span>
-                        </h3>
-                        <p class="text-xs text-gray-300 italic">
-                            Go and Work Quietly
-                        </p>
-                    </div>
-                </div>
+    <div class="bg-white rounded-full p-1.5 shadow-lg flex-shrink-0 w-16 h-16 flex items-center justify-center overflow-hidden">
+        <img src="{{ asset('images/logo.png') }}" 
+             class="w-auto h-auto max-w-[80%] max-h-[80%] object-contain"
+             alt="Diocese of Mzuzu Logo">
+    </div>
+    <div>
+        <h3 class="font-serif font-bold text-lg sm:text-xl">
+            Catholic <span class="text-[#0EA5E9]">Diocese of Mzuzu</span>
+        </h3>
+        <p class="text-xs text-gray-300 italic">
+            Go and Work Quietly
+        </p>
+    </div>
+</div>
                 <p class="text-gray-300 text-sm leading-relaxed mb-4">
                     Serving the Catholic community in northern Malawi through faith, education, healthcare, and social development since 1978.
                 </p>
@@ -102,19 +101,9 @@
         
         <!-- Bottom Bar -->
         <div class="pt-6 text-center">
-            <!--<div class="flex flex-wrap justify-center gap-4 text-sm text-gray-300 mb-4">
-                <a href="#" class="hover:text-[#0EA5E9] transition">Privacy Policy</a>
-                <span class="text-gray-600">|</span>
-                <a href="#" class="hover:text-[#0EA5E9] transition">Terms of Use</a>
-                <span class="text-gray-600">|</span>
-                <a href="#" class="hover:text-[#0EA5E9] transition">Cookie Policy</a>
-                
-                
-            </div>-->
             <p class="text-gray-400 text-xs">
                 &copy; {{ date('Y') }} Roman Catholic Diocese of Mzuzu. All Rights Reserved.
             </p>
-            
         </div>
         
     </div>

@@ -26,8 +26,8 @@
                          class="w-16 h-16 md:w-20 md:h-20 object-contain"
                          alt="Diocese of Mzuzu Logo">
                     <div class="text-center">
-                        <h1 class="font-serif font-bold text-2xl md:text-3xl text-[#1E3A5F]">
-                            Mzuzu <span class="text-[#0EA5E9]">Archdiocese</span>
+                        <h1 class="font-serif font-bold text-xl sm:text-2xl md:text-3xl text-[#1E3A5F]">
+                            Catholic <span class="text-[#0EA5E9]">Diocese of Mzuzu</span>
                         </h1>
                         <p class="text-xs text-gray-500 italic font-serif tracking-wide">
                             Go and Work Quietly
@@ -105,8 +105,8 @@
                      class="w-12 h-12 object-contain"
                      alt="Diocese of Mzuzu Logo">
                 <div>
-                    <h1 class="font-serif font-bold text-xl text-[#1E3A5F]">
-                        Mzuzu <span class="text-[#0EA5E9]">Archdiocese</span>
+                   <h1 class="font-serif font-bold text-base xs:text-lg sm:text-xl text-[#1E3A5F] leading-tight">
+                        Catholic <span class="text-[#0EA5E9]">Diocese of Mzuzu</span>
                     </h1>
                     <p class="text-xs text-gray-500 italic font-serif tracking-wide">
                         Go and Work Quietly

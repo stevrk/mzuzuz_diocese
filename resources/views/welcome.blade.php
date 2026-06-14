@@ -63,11 +63,11 @@
         <!-- Section Header / Title on Top (Centered) -->
         <div class="text-center mb-12">
             <span class="text-[#0EA5E9] font-semibold tracking-wide text-sm uppercase">
-                <i class="fas fa-cross mr-2"></i> Message from the Archbishop
+                <i class="fas fa-cross mr-2"></i> Message from the Bishop
             </span>
             
             <h2 class="text-3xl md:text-4xl font-bold mt-3 font-serif text-[#1E3A5F]">
-                Welcome to the <span class="text-[#0EA5E9]">Archdiocese of Mzuzu</span>
+                Welcome to <span class="text-[#0EA5E9]">Mzuzu diocese</span>
             </h2>
             
             <div class="w-20 h-1 bg-[#0EA5E9] mt-4 rounded-full mx-auto"></div>
@@ -90,51 +90,52 @@
             
             <!-- Welcome Message - Right Column -->
             <div class="fade-up text-left">
-                
-                <p class="text-gray-600 leading-relaxed text-center">
-                    Dear brothers and sisters in Christ,
-                </p>
-                
-                <p class="mt-3 text-gray-600 leading-relaxed text-center">
-                    It is with great joy and humble gratitude that I warmly welcome you to the Archdiocese of Mzuzu. 
-                    We are a living and vibrant family of faith, united in Christ and committed to proclaiming the Gospel,
-                    serving God's people, and fostering spiritual and social transformation in our communities.
-                </p>
-                
-                <p class="mt-3 text-gray-600 leading-relaxed text-center">
-                    In our Archdiocese, the Church is present through our parishes, institutions, clergy, religious men and women, 
-                    and the lay faithful who together continue the mission of Christ in Northern Malawi. We strive to live out the
-                    values of faith, hope, and love in all that we do.
-                </p>
-                
-                <p class="mt-3 text-gray-600 leading-relaxed text-center">
-                    Whether you are a member of our local Church, a visitor, or someone seeking to deepen your understanding of the Catholic faith, 
-                    I invite you to journey with us. May you find spiritual nourishment, encouragement, and a sense of belonging within our Archdiocesan family.
-                </p>
-                
-                <p class="mt-3 text-gray-600 leading-relaxed text-center">
-                    May Almighty God bless you abundantly, and may Our Lady, Mother of the Church, continue to intercede for and guide our Archdiocese.
-                </p>
+    
+    <p class="text-gray-600 leading-relaxed text-center">
+        Dear brothers and sisters in Christ,
+    </p>
+    
+    <p class="mt-3 text-gray-600 leading-relaxed text-center">
+        It is with great joy and humble gratitude that I warmly welcome you to the <span class="font-semibold">Roman Catholic Diocese of Mzuzu</span>. 
+        We are a living and vibrant family of faith, united in Christ and committed to proclaiming the Gospel,
+        serving God's people, and fostering spiritual and social transformation in our communities.
+    </p>
+    
+    <p class="mt-3 text-gray-600 leading-relaxed text-center">
+        In our <span class="font-semibold">Diocese</span>, the Church is present through our parishes, institutions, clergy, religious men and women, 
+        and the lay faithful who together continue the mission of Christ in Northern Malawi. We strive to live out the
+        values of faith, hope, and love in all that we do.
+    </p>
+    
+    <p class="mt-3 text-gray-600 leading-relaxed text-center">
+        Whether you are a member of our local Church, a visitor, or someone seeking to deepen your understanding of the Catholic faith, 
+        I invite you to journey with us. May you find spiritual nourishment, encouragement, and a sense of belonging within our diocesan family.
+    </p>
+    
+    <p class="mt-3 text-gray-600 leading-relaxed text-center">
+        May Almighty God bless you abundantly, and may Our Lady, Mother of the Church, continue to intercede for and guide our <span class="font-semibold">Diocese of Mzuzu</span>.
+    </p>
 
-                <div class="mt-6">
-                    <p class="font-bold text-[#1E3A5F] text-lg text-center">
-                        + Most Rev. Yohane Suzgo Nyirenda
-                    </p>
-                    <p class="text-gray-500 text-sm text-center">
-                        Archbishop of Mzuzu
-                    </p>
-                </div>
+    <div class="mt-6">
+        <p class="font-bold text-[#1E3A5F] text-lg text-center">
+            Rt. Rev. Yohane Suzgo Nyirenda
+        </p>
+        <p class="text-gray-500 text-sm text-center">
+            Bishop of Mzuzu
+        </p>
+    </div>
 
-                <!-- Optional Button -->
-                <!--
-                <a href="#"
-                   class="inline-flex items-center mt-6 bg-[#0EA5E9] text-white px-6 py-3 rounded-lg font-bold hover:bg-[#0284C7] transition shadow-md">
-                    Read Full Message
-                    <i class="fas fa-arrow-right ml-2"></i>
-                </a>
-                -->
-                
-            </div>
+    <!-- Optional Button -->
+    <!--
+    <a href="#"
+       class="inline-flex items-center mt-6 bg-[#0EA5E9] text-white px-6 py-3 rounded-lg font-bold hover:bg-[#0284C7] transition shadow-md">
+        Read Full Message
+        <i class="fas fa-arrow-right ml-2"></i>
+    </a>
+    -->
+    
+</div>
+            
             
         </div>
         
@@ -638,214 +639,366 @@
         
     </div>
 </section>
+
 <!-- Parish Quick Links Section -->
 <section class="py-16 md:py-20 bg-gradient-to-br from-[#1E3A5F] to-[#0EA5E9]">
     <div class="max-w-7xl mx-auto px-5">
         
         <!-- Section Header -->
         <div class="text-center mb-12">
-            <!-- <span class="text-white/80 font-semibold tracking-wide text-sm uppercase">
-                <i class="fas fa-church mr-2"></i> Find Your Parish
-            </span>-->
             <h2 class="text-3xl md:text-4xl font-bold mt-2 font-serif text-white">
                 Parish Quick Links
             </h2>
             <div class="w-20 h-1 bg-white/50 mx-auto mt-4 rounded-full"></div>
             <p class="text-white/80 mt-4 max-w-2xl mx-auto">
-                Quickly find and connect with parishes across the Archdiocese of Mzuzu
+                Quickly find and connect with parishes across Mzuzu diocese 
             </p>
         </div>
         
-        <!-- Parish Categories / Deaneries Tabs -->
-        <div class="flex flex-wrap justify-center gap-3 mb-10">
-            <button class="parish-tab active bg-white text-[#1E3A5F] px-5 py-2 rounded-full font-bold text-sm hover:shadow-lg transition" data-deanery="all">
-                All Parishes
-            </button>
-            <button class="parish-tab bg-white/20 text-white px-5 py-2 rounded-full font-bold text-sm hover:bg-white/30 transition" data-deanery="mzuzu">
-                Mzuzu Deanery
-            </button>
-            <button class="parish-tab bg-white/20 text-white px-5 py-2 rounded-full font-bold text-sm hover:bg-white/30 transition" data-deanery="north">
-                Northern Deanery
-            </button>
-            <button class="parish-tab bg-white/20 text-white px-5 py-2 rounded-full font-bold text-sm hover:bg-white/30 transition" data-deanery="south">
-                Southern Deanery
-            </button>
-            <button class="parish-tab bg-white/20 text-white px-5 py-2 rounded-full font-bold text-sm hover:bg-white/30 transition" data-deanery="central">
-                Central Deanery
-            </button>
-        </div>
-        
-        <!-- Parishes Grid -->
-        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5" id="parishesGrid">
+        <!-- Deanery Sections -->
+        <div class="space-y-10">
             
-            <!-- Parish 1 - St. Peter's Cathedral (Mzuzu Deanery) -->
-            <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-5 hover:bg-white/20 transition-all duration-300 group cursor-pointer" data-deanery="mzuzu">
-                <div class="flex items-start gap-4">
-                    <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition">
-                        <i class="fas fa-church text-xl text-white group-hover:text-[#0EA5E9] transition"></i>
-                    </div>
-                    <div class="flex-1">
-                        <h3 class="font-bold text-lg text-white">St. Peter's Cathedral</h3>
-                        <p class="text-white/70 text-sm">Mzuzu City</p>
-                        <div class="flex items-center gap-3 mt-2 text-xs text-white/60">
-                            <span><i class="far fa-clock mr-1"></i> Mass: Sun 7:00 AM, 9:00 AM</span>
+            <!-- NORTHERN DEANERY -->
+            <div>
+                <h3 class="text-2xl font-bold text-white mb-4 border-l-4 border-white pl-4">Northern Deanery</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    
+                    <!-- Rumphi — St. Denis Parish -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. Denis Parish</h4>
+                                <p class="text-white/70 text-sm">Rumphi</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
                         </div>
-                        <a href="#" class="inline-flex items-center mt-2 text-white/80 text-sm hover:text-white transition gap-1">
-                            View Details <i class="fas fa-arrow-right"></i>
-                        </a>
                     </div>
+                    
+                    <!-- Mzambazi — St. John's Parish -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. John's Parish</h4>
+                                <p class="text-white/70 text-sm">Mzambazi</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Mpherembe -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Mpherembe Parish</h4>
+                                <p class="text-white/70 text-sm">Mpherembe</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
                 </div>
             </div>
             
-            <!-- Parish 2 - St. Joseph the Worker (Mzuzu Deanery) -->
-            <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-5 hover:bg-white/20 transition-all duration-300 group cursor-pointer" data-deanery="mzuzu">
-                <div class="flex items-start gap-4">
-                    <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition">
-                        <i class="fas fa-church text-xl text-white group-hover:text-[#0EA5E9] transition"></i>
-                    </div>
-                    <div class="flex-1">
-                        <h3 class="font-bold text-lg text-white">St. Joseph the Worker</h3>
-                        <p class="text-white/70 text-sm">Chibavi, Mzuzu</p>
-                        <div class="flex items-center gap-3 mt-2 text-xs text-white/60">
-                            <span><i class="far fa-clock mr-1"></i> Mass: Sun 8:00 AM</span>
+            <!-- CENTRAL DEANERY -->
+            <div>
+                <h3 class="text-2xl font-bold text-white mb-4 border-l-4 border-white pl-4">Central Deanery</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    
+                    <!-- St. Peter's Cathedral Parish -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. Peter's Cathedral Parish</h4>
+                                <p class="text-white/70 text-sm">Mzuzu</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
                         </div>
-                        <a href="#" class="inline-flex items-center mt-2 text-white/80 text-sm hover:text-white transition gap-1">
-                            View Details <i class="fas fa-arrow-right"></i>
-                        </a>
                     </div>
+                    
+                    <!-- St. Alphonsus Rodriguez Parish, Masasa -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. Alphonsus Rodriguez Parish</h4>
+                                <p class="text-white/70 text-sm">Masasa</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- St. Albert the Great Parish -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. Albert the Great Parish</h4>
+                                <p class="text-white/70 text-sm">Mzuzu</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- St. Martin de Porres Parish, Chizani -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. Martin de Porres Parish</h4>
+                                <p class="text-white/70 text-sm">Chizani</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- St. Thomas the Apostle Parish -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. Thomas the Apostle Parish</h4>
+                                <p class="text-white/70 text-sm">Mzuzu</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- St. Padre Pio Parish -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. Padre Pio Parish</h4>
+                                <p class="text-white/70 text-sm">Mzuzu</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- St. Joseph's Parish, Nkhata Bay -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. Joseph's Parish</h4>
+                                <p class="text-white/70 text-sm">Nkhata Bay</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- St. Mary's Parish, Kasitu -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. Mary's Parish</h4>
+                                <p class="text-white/70 text-sm">Kasitu</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- St. Augustine Parish -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. Augustine Parish</h4>
+                                <p class="text-white/70 text-sm">Bwengu</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- St. Michael's Parish, Ekwendeni -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. Michael's Parish</h4>
+                                <p class="text-white/70 text-sm">Ekwendeni</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
                 </div>
             </div>
             
-            <!-- Parish 3 - Our Lady of Fatima (Mzuzu Deanery) -->
-            <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-5 hover:bg-white/20 transition-all duration-300 group cursor-pointer" data-deanery="mzuzu">
-                <div class="flex items-start gap-4">
-                    <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition">
-                        <i class="fas fa-church text-xl text-white group-hover:text-[#0EA5E9] transition"></i>
-                    </div>
-                    <div class="flex-1">
-                        <h3 class="font-bold text-lg text-white">Our Lady of Fatima</h3>
-                        <p class="text-white/70 text-sm">Zolozolo, Mzuzu</p>
-                        <div class="flex items-center gap-3 mt-2 text-xs text-white/60">
-                            <span><i class="far fa-clock mr-1"></i> Mass: Sun 7:30 AM, 10:00 AM</span>
+            <!-- SOUTHERN DEANERY -->
+            <div>
+                <h3 class="text-2xl font-bold text-white mb-4 border-l-4 border-white pl-4">Southern Deanery</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    
+                    <!-- St. Thérèse of the Child Jesus Parish, Katete -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. Thérèse of the Child Jesus Parish</h4>
+                                <p class="text-white/70 text-sm">Katete</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
                         </div>
-                        <a href="#" class="inline-flex items-center mt-2 text-white/80 text-sm hover:text-white transition gap-1">
-                            View Details <i class="fas fa-arrow-right"></i>
-                        </a>
                     </div>
-                </div>
-            </div>
-            
-            <!-- Parish 4 - St. Patrick's (Northern Deanery) -->
-            <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-5 hover:bg-white/20 transition-all duration-300 group cursor-pointer" data-deanery="north">
-                <div class="flex items-start gap-4">
-                    <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition">
-                        <i class="fas fa-church text-xl text-white group-hover:text-[#0EA5E9] transition"></i>
-                    </div>
-                    <div class="flex-1">
-                        <h3 class="font-bold text-lg text-white">St. Patrick's Parish</h3>
-                        <p class="text-white/70 text-sm">Rumphi</p>
-                        <div class="flex items-center gap-3 mt-2 text-xs text-white/60">
-                            <span><i class="far fa-clock mr-1"></i> Mass: Sun 9:00 AM</span>
+                    
+                    <!-- St. Paul's Parish -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. Paul's Parish</h4>
+                                <p class="text-white/70 text-sm">Southern Deanery</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
                         </div>
-                        <a href="#" class="inline-flex items-center mt-2 text-white/80 text-sm hover:text-white transition gap-1">
-                            View Details <i class="fas fa-arrow-right"></i>
-                        </a>
                     </div>
-                </div>
-            </div>
-            
-            <!-- Parish 5 - Sacred Heart (Northern Deanery) -->
-            <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-5 hover:bg-white/20 transition-all duration-300 group cursor-pointer" data-deanery="north">
-                <div class="flex items-start gap-4">
-                    <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition">
-                        <i class="fas fa-church text-xl text-white group-hover:text-[#0EA5E9] transition"></i>
-                    </div>
-                    <div class="flex-1">
-                        <h3 class="font-bold text-lg text-white">Sacred Heart Parish</h3>
-                        <p class="text-white/70 text-sm">Mzuzu</p>
-                        <div class="flex items-center gap-3 mt-2 text-xs text-white/60">
-                            <span><i class="far fa-clock mr-1"></i> Mass: Sun 7:00 AM</span>
+                    
+                    <!-- Utatu Woyera Parish -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Utatu Woyera Parish</h4>
+                                <p class="text-white/70 text-sm">Southern Deanery</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
                         </div>
-                        <a href="#" class="inline-flex items-center mt-2 text-white/80 text-sm hover:text-white transition gap-1">
-                            View Details <i class="fas fa-arrow-right"></i>
-                        </a>
                     </div>
-                </div>
-            </div>
-            
-            <!-- Parish 6 - St. Anne's (Northern Deanery) -->
-            <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-5 hover:bg-white/20 transition-all duration-300 group cursor-pointer" data-deanery="north">
-                <div class="flex items-start gap-4">
-                    <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition">
-                        <i class="fas fa-church text-xl text-white group-hover:text-[#0EA5E9] transition"></i>
-                    </div>
-                    <div class="flex-1">
-                        <h3 class="font-bold text-lg text-white">St. Anne's Parish</h3>
-                        <p class="text-white/70 text-sm">Nkhata Bay</p>
-                        <div class="flex items-center gap-3 mt-2 text-xs text-white/60">
-                            <span><i class="far fa-clock mr-1"></i> Mass: Sun 8:30 AM</span>
+                    
+                    <!-- St. Monica Parish, Embangweni -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. Monica Parish</h4>
+                                <p class="text-white/70 text-sm">Embangweni</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
                         </div>
-                        <a href="#" class="inline-flex items-center mt-2 text-white/80 text-sm hover:text-white transition gap-1">
-                            View Details <i class="fas fa-arrow-right"></i>
-                        </a>
                     </div>
-                </div>
-            </div>
-            
-            <!-- Parish 7 - St. John the Baptist (Southern Deanery) -->
-            <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-5 hover:bg-white/20 transition-all duration-300 group cursor-pointer" data-deanery="south">
-                <div class="flex items-start gap-4">
-                    <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition">
-                        <i class="fas fa-church text-xl text-white group-hover:text-[#0EA5E9] transition"></i>
-                    </div>
-                    <div class="flex-1">
-                        <h3 class="font-bold text-lg text-white">St. John the Baptist</h3>
-                        <p class="text-white/70 text-sm">Mzimba</p>
-                        <div class="flex items-center gap-3 mt-2 text-xs text-white/60">
-                            <span><i class="far fa-clock mr-1"></i> Mass: Sun 9:00 AM</span>
+                    
+                    <!-- St. Francis de Sales Parish, Edingeni -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">St. Francis de Sales Parish</h4>
+                                <p class="text-white/70 text-sm">Edingeni</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
                         </div>
-                        <a href="#" class="inline-flex items-center mt-2 text-white/80 text-sm hover:text-white transition gap-1">
-                            View Details <i class="fas fa-arrow-right"></i>
-                        </a>
                     </div>
-                </div>
-            </div>
-            
-            <!-- Parish 8 - Holy Trinity (Central Deanery) -->
-            <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-5 hover:bg-white/20 transition-all duration-300 group cursor-pointer" data-deanery="central">
-                <div class="flex items-start gap-4">
-                    <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition">
-                        <i class="fas fa-church text-xl text-white group-hover:text-[#0EA5E9] transition"></i>
-                    </div>
-                    <div class="flex-1">
-                        <h3 class="font-bold text-lg text-white">Holy Trinity Parish</h3>
-                        <p class="text-white/70 text-sm">Mbalachanda</p>
-                        <div class="flex items-center gap-3 mt-2 text-xs text-white/60">
-                            <span><i class="far fa-clock mr-1"></i> Mass: Sun 10:00 AM</span>
+                    
+                    <!-- Holy Cross Parish, Nkhamenya -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Holy Cross Parish</h4>
+                                <p class="text-white/70 text-sm">Nkhamenya</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
                         </div>
-                        <a href="#" class="inline-flex items-center mt-2 text-white/80 text-sm hover:text-white transition gap-1">
-                            View Details <i class="fas fa-arrow-right"></i>
-                        </a>
                     </div>
-                </div>
-            </div>
-            
-            <!-- Parish 9 - Christ the King (Central Deanery) -->
-            <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-5 hover:bg-white/20 transition-all duration-300 group cursor-pointer" data-deanery="central">
-                <div class="flex items-start gap-4">
-                    <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition">
-                        <i class="fas fa-church text-xl text-white group-hover:text-[#0EA5E9] transition"></i>
-                    </div>
-                    <div class="flex-1">
-                        <h3 class="font-bold text-lg text-white">Christ the King Parish</h3>
-                        <p class="text-white/70 text-sm">Emeya</p>
-                        <div class="flex items-center gap-3 mt-2 text-xs text-white/60">
-                            <span><i class="far fa-clock mr-1"></i> Mass: Sun 7:30 AM</span>
+                    
+                    <!-- Holy Family Parish, Bowe -->
+                    <div class="parish-card bg-white/10 backdrop-blur-sm rounded-2xl p-4 hover:bg-white/20 transition-all duration-300 group cursor-pointer">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center group-hover:bg-white transition flex-shrink-0">
+                                <i class="fas fa-church text-lg text-white group-hover:text-[#0EA5E9] transition"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Holy Family Parish</h4>
+                                <p class="text-white/70 text-sm">Bowe</p>
+                                <a href="#" class="inline-flex items-center mt-1 text-white/60 text-xs hover:text-white transition gap-1">
+                                    View Details <i class="fas fa-arrow-right text-xs"></i>
+                                </a>
+                            </div>
                         </div>
-                        <a href="#" class="inline-flex items-center mt-2 text-white/80 text-sm hover:text-white transition gap-1">
-                            View Details <i class="fas fa-arrow-right"></i>
-                        </a>
                     </div>
+                    
                 </div>
             </div>
             
@@ -861,39 +1014,6 @@
     </div>
 </section>
 
-<script>
-    // Parish filtering by deanery
-    const tabs = document.querySelectorAll('.parish-tab');
-    const parishCards = document.querySelectorAll('.parish-card');
-    
-    tabs.forEach(tab => {
-        tab.addEventListener('click', () => {
-            // Remove active class from all tabs
-            tabs.forEach(t => {
-                t.classList.remove('active', 'bg-white', 'text-[#1E3A5F]');
-                t.classList.add('bg-white/20', 'text-white');
-            });
-            
-            // Add active class to clicked tab
-            tab.classList.add('active', 'bg-white', 'text-[#1E3A5F]');
-            tab.classList.remove('bg-white/20', 'text-white');
-            
-            // Get selected deanery
-            const selectedDeanery = tab.getAttribute('data-deanery');
-            
-            // Filter parishes
-            parishCards.forEach(card => {
-                if (selectedDeanery === 'all' || card.getAttribute('data-deanery') === selectedDeanery) {
-                    card.style.display = 'block';
-                } else {
-                    card.style.display = 'none';
-                }
-            });
-        });
-    });
-</script>
-
-<!-- Photo and Media Highlights Section -->
 <section class="py-16 md:py-20 bg-white">
     <div class="max-w-7xl mx-auto px-5">
         
@@ -907,7 +1027,7 @@
             </h2>
             <div class="w-20 h-1 bg-[#0EA5E9] mx-auto mt-4 rounded-full"></div>
             <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
-                Capturing the life, faith, and community moments across the Archdiocese of Mzuzu
+                Capturing the life, faith, and community moments across Mzuzu Diocese
             </p>
         </div>
         
@@ -926,11 +1046,11 @@
                 </div>
                 <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6">
                     <p class="text-white text-sm font-semibold">Featured Video</p>
-                    <h3 class="text-white text-xl font-bold">Archbishop's Easter Message 2026</h3>
+                    <h3 class="text-white text-xl font-bold">Bishop's Easter Message 2026</h3>
                 </div>
             </div>
             
-            <!-- Photo Gallery Preview -->
+            <!-- Photo Gallery Preview - Reduced to 2 images -->
             <div class="grid grid-cols-2 gap-3">
                 <div class="relative rounded-xl overflow-hidden h-40 cursor-pointer group">
                     <img src="{{ asset('images/news/news1.jpg') }}" 
@@ -944,23 +1064,11 @@
                          alt="Official Opening">
                     <div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition"></div>
                 </div>
-                <div class="relative rounded-xl overflow-hidden h-40 cursor-pointer group">
-                    <img src="{{ asset('images/news/news3.jpg') }}" 
-                         class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
-                         alt="Baptism">
-                    <div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition"></div>
-                </div>
-                <div class="relative rounded-xl overflow-hidden h-40 cursor-pointer group">
-                    <img src="{{ asset('images/carousel/carousel2.jpg') }}" 
-                         class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
-                         alt="Youth Gathering">
-                    <div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition"></div>
-                </div>
             </div>
         </div>
         
-        <!-- Photo Gallery Grid -->
-        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        <!-- Photo Gallery Grid - Reduced to 4 images -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
             
             <!-- Gallery Item 1 -->
             <div class="group relative rounded-xl overflow-hidden cursor-pointer aspect-square">
@@ -1002,50 +1110,6 @@
                 </div>
             </div>
             
-            <!-- Gallery Item 5 -->
-            <div class="group relative rounded-xl overflow-hidden cursor-pointer aspect-square">
-                <img src="{{ asset('images/news/news2.jpg') }}" 
-                     class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
-                     alt="Gallery Image 5">
-                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
-                    <i class="fas fa-search-plus text-white text-2xl"></i>
-                </div>
-            </div>
-            
-            <!-- Gallery Item 6 -->
-            <div class="group relative rounded-xl overflow-hidden cursor-pointer aspect-square">
-                <img src="{{ asset('images/news/news3.jpg') }}" 
-                     class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
-                     alt="Gallery Image 6">
-                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
-                    <i class="fas fa-search-plus text-white text-2xl"></i>
-                </div>
-            </div>
-            
-            <!-- Gallery Item 7 - YouTube Video Thumbnail -->
-            <div class="group relative rounded-xl overflow-hidden cursor-pointer aspect-square">
-                <img src="{{ asset('images/carousel/carousel1.jpg') }}" 
-                     class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
-                     alt="YouTube Video">
-                <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
-                    <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center">
-                        <i class="fab fa-youtube text-white text-xl"></i>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Gallery Item 8 - Facebook Video -->
-            <div class="group relative rounded-xl overflow-hidden cursor-pointer aspect-square">
-                <img src="{{ asset('images/carousel/carousel2.jpg') }}" 
-                     class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
-                     alt="Facebook Video">
-                <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
-                    <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center">
-                        <i class="fab fa-facebook-f text-white text-xl"></i>
-                    </div>
-                </div>
-            </div>
-            
         </div>
         
         <!-- View Full Gallery Button -->
@@ -1055,27 +1119,9 @@
             </a>
         </div>
         
-        <!-- Social Media Links -->
-        <!--<div class="flex justify-center gap-4 mt-8">
-            <a href="#" class="w-10 h-10 bg-[#1877F2] text-white rounded-full flex items-center justify-center hover:scale-110 transition">
-                <i class="fab fa-facebook-f"></i>
-            </a>
-            <a href="#" class="w-10 h-10 bg-[#FF0000] text-white rounded-full flex items-center justify-center hover:scale-110 transition">
-                <i class="fab fa-youtube"></i>
-            </a>
-            <a href="#" class="w-10 h-10 bg-[#25D366] text-white rounded-full flex items-center justify-center hover:scale-110 transition">
-                <i class="fab fa-whatsapp"></i>
-            </a>
-            <a href="#" class="w-10 h-10 bg-[#1DA1F2] text-white rounded-full flex items-center justify-center hover:scale-110 transition">
-                <i class="fab fa-twitter"></i>
-            </a>
-            <a href="#" class="w-10 h-10 bg-[#E4405F] text-white rounded-full flex items-center justify-center hover:scale-110 transition">
-                <i class="fab fa-instagram"></i>
-            </a>
-        </div>-->
-        
     </div>
 </section>
+
 
 
 
