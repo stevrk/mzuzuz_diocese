@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: mzuzu-archdiocese
+    runtime: image
+    repo: https://github.com/yourusername/mzuzu-archdiocese
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: false
+      - key: APP_KEY
+        generateValue: true
