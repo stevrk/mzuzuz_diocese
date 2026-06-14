@@ -69,19 +69,19 @@ RUN chmod 755 /var/www/html/public/index.php
 # Configure Apache to listen on port 10000
 RUN sed -i 's/Listen 80/Listen 10000/g' /etc/apache2/ports.conf
 
-# Create Laravel virtual host configuration
-RUN echo '<VirtualHost *:10000>
-    ServerName localhost
-    DocumentRoot /var/www/html/public
-    
-    <Directory /var/www/html/public>
-        Options Indexes FollowSymLinks
-        AllowOverride All
-        Require all granted
-    </Directory>
-    
-    ErrorLog ${APACHE_LOG_DIR}/error.log
-    CustomLog ${APACHE_LOG_DIR}/access.log combined
+# Create Laravel virtual host configuration using printf (fixes the parsing error)
+RUN printf '<VirtualHost *:10000>\n\
+    ServerName localhost\n\
+    DocumentRoot /var/www/html/public\n\
+    \n\
+    <Directory /var/www/html/public>\n\
+        Options Indexes FollowSymLinks\n\
+        AllowOverride All\n\
+        Require all granted\n\
+    </Directory>\n\
+    \n\
+    ErrorLog ${APACHE_LOG_DIR}/error.log\n\
+    CustomLog ${APACHE_LOG_DIR}/access.log combined\n\
 </VirtualHost>' > /etc/apache2/sites-available/laravel.conf
 
 # Enable the site
