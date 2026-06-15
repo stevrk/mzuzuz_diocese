@@ -3,7 +3,7 @@
 @section('title', 'Home - Mzuzu Archdiocese')
 
 @section('content')
-<!-- Carousel Section with Dynamic Captions -->
+
 <section class="relative w-full overflow-hidden bg-black">
     <div class="relative h-[400px] md:h-[500px] w-full">
         
@@ -12,50 +12,231 @@
             <!-- Slide 1 -->
             <div class="min-w-full h-full bg-cover bg-center bg-no-repeat relative" 
                  style="background-image: url('{{ asset('images/carousel/carousel1.jpg') }}');">
-                <div class="absolute inset-0 bg-black/50"></div>
+                <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent"></div>
             </div>
             
             <!-- Slide 2 -->
             <div class="min-w-full h-full bg-cover bg-center bg-no-repeat relative" 
                  style="background-image: url('{{ asset('images/carousel/carousel2.jpg') }}');">
-                <div class="absolute inset-0 bg-black/50"></div>
+                <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent"></div>
             </div>
             
             <!-- Slide 3 -->
             <div class="min-w-full h-full bg-cover bg-center bg-no-repeat relative" 
                  style="background-image: url('{{ asset('images/carousel/carousel3.jpg') }}');">
-                <div class="absolute inset-0 bg-black/50"></div>
+                <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent"></div>
             </div>
         </div>
         
-        <!-- Dynamic Centered Captions -->
-        <div class="absolute inset-0 flex items-center justify-center z-10 pointer-events-none">
-            <div class="text-center text-white px-5 transition-opacity duration-500" id="captionContainer">
-                <h2 id="captionTitle" class="text-3xl md:text-5xl lg:text-6xl font-bold font-serif mb-4 drop-shadow-lg">
-                    Welcome to Mzuzu Archdiocese
-                </h2>
-                <p id="captionSubtitle" class="text-base md:text-xl text-gray-200 max-w-2xl mx-auto">
-                    A community of faith, hope, and service in northern Malawi
-                </p>
+        <!-- Dynamic Left-Aligned Captions -->
+        <div class="absolute inset-0 flex items-center z-10 pointer-events-none">
+            <div class="px-5 md:px-12 lg:px-20 transition-opacity duration-500 max-w-3xl" id="captionContainer">
+                <!-- Slide 1 Caption -->
+                <div id="caption1" class="caption-content">
+                    <div class="inline-block bg-[#0EA5E9]/20 backdrop-blur-sm px-4 md:px-6 py-1.5 md:py-2 rounded-full mb-3 md:mb-4">
+                        <span class="text-[#0EA5E9] font-semibold tracking-wide text-xs md:text-sm uppercase">
+                            <i class="fas fa-church mr-2"></i> Diocese of Mzuzu
+                        </span>
+                    </div>
+                    <h2 class="text-2xl md:text-5xl lg:text-6xl font-bold font-serif mb-3 md:mb-4 text-white drop-shadow-lg">
+                        Walking Together in <span class="text-[#0EA5E9]">Faith</span>
+                    </h2>
+                    <p class="text-sm md:text-xl text-gray-200 max-w-2xl leading-relaxed">
+                        Join us as we journey in faith, spreading the love of Christ across northern Malawi
+                    </p>
+                </div>
+                
+                <!-- Slide 2 Caption -->
+                <div id="caption2" class="caption-content hidden">
+                    <div class="inline-block bg-[#0EA5E9]/20 backdrop-blur-sm px-4 md:px-6 py-1.5 md:py-2 rounded-full mb-3 md:mb-4">
+                        <span class="text-[#0EA5E9] font-semibold tracking-wide text-xs md:text-sm uppercase">
+                            <i class="fas fa-hands-helping mr-2"></i> Our Mission
+                        </span>
+                    </div>
+                    <h2 class="text-2xl md:text-5xl lg:text-6xl font-bold font-serif mb-3 md:mb-4 text-white drop-shadow-lg">
+                        Serving <span class="text-[#0EA5E9]">Communities</span> with Love
+                    </h2>
+                    <p class="text-sm md:text-xl text-gray-200 max-w-2xl leading-relaxed">
+                        Through education, healthcare, and social development, we build hope and transform lives
+                    </p>
+                </div>
+                
+                <!-- Slide 3 Caption -->
+                <div id="caption3" class="caption-content hidden">
+                    <div class="inline-block bg-[#0EA5E9]/20 backdrop-blur-sm px-4 md:px-6 py-1.5 md:py-2 rounded-full mb-3 md:mb-4">
+                        <span class="text-[#0EA5E9] font-semibold tracking-wide text-xs md:text-sm uppercase">
+                            <i class="fas fa-users mr-2"></i> Join Us
+                        </span>
+                    </div>
+                    <h2 class="text-2xl md:text-5xl lg:text-6xl font-bold font-serif mb-3 md:mb-4 text-white drop-shadow-lg">
+                        <span class="text-[#0EA5E9]">Go and Work</span> Quietly
+                    </h2>
+                    <p class="text-sm md:text-xl text-gray-200 max-w-2xl leading-relaxed">
+                        Become part of our vibrant Catholic family. Find a parish near you and grow in faith
+                    </p>
+                </div>
             </div>
         </div>
         
-        <!-- Navigation Arrows -->
-        <button id="prevBtn" class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white rounded-full w-10 h-10 md:w-12 md:h-12 flex items-center justify-center transition duration-300 z-20">
+        <!-- Navigation Arrows - Hidden on mobile, visible on desktop -->
+        <button id="prevBtn" class="hidden md:flex absolute left-4 top-1/2 -translate-y-1/2 bg-[#0EA5E9]/80 hover:bg-[#0EA5E9] text-white rounded-full w-10 h-10 md:w-12 md:h-12 items-center justify-center transition duration-300 z-20 shadow-lg">
             <i class="fas fa-chevron-left text-lg md:text-xl"></i>
         </button>
-        <button id="nextBtn" class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white rounded-full w-10 h-10 md:w-12 md:h-12 flex items-center justify-center transition duration-300 z-20">
+        <button id="nextBtn" class="hidden md:flex absolute right-4 top-1/2 -translate-y-1/2 bg-[#0EA5E9]/80 hover:bg-[#0EA5E9] text-white rounded-full w-10 h-10 md:w-12 md:h-12 items-center justify-center transition duration-300 z-20 shadow-lg">
             <i class="fas fa-chevron-right text-lg md:text-xl"></i>
         </button>
         
         <!-- Dots Indicator -->
-        <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-3 z-20">
-            <button class="dot w-3 h-3 rounded-full bg-white/50 transition-all duration-300" data-index="0"></button>
-            <button class="dot w-3 h-3 rounded-full bg-white/50 transition-all duration-300" data-index="1"></button>
-            <button class="dot w-3 h-3 rounded-full bg-white/50 transition-all duration-300" data-index="2"></button>
+        <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-2 md:gap-3 z-20">
+            <button class="dot w-2 h-2 md:w-3 md:h-3 rounded-full bg-white/50 transition-all duration-300 hover:bg-[#0EA5E9] data-[active=true]:bg-[#0EA5E9] data-[active=true]:w-4 md:data-[active=true]:w-6" data-index="0"></button>
+            <button class="dot w-2 h-2 md:w-3 md:h-3 rounded-full bg-white/50 transition-all duration-300 hover:bg-[#0EA5E9] data-[active=true]:bg-[#0EA5E9] data-[active=true]:w-4 md:data-[active=true]:w-6" data-index="1"></button>
+            <button class="dot w-2 h-2 md:w-3 md:h-3 rounded-full bg-white/50 transition-all duration-300 hover:bg-[#0EA5E9] data-[active=true]:bg-[#0EA5E9] data-[active=true]:w-4 md:data-[active=true]:w-6" data-index="2"></button>
         </div>
     </div>
 </section>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const track = document.getElementById('carouselTrack');
+        const slides = track.children;
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const dots = document.querySelectorAll('.dot');
+        
+        // Caption elements
+        const caption1 = document.getElementById('caption1');
+        const caption2 = document.getElementById('caption2');
+        const caption3 = document.getElementById('caption3');
+        const captions = [caption1, caption2, caption3];
+        
+        let currentIndex = 0;
+        let autoPlayInterval;
+        const totalSlides = slides.length;
+        
+        // Update carousel position and captions
+        function updateCarousel(index) {
+            track.style.transform = `translateX(-${index * 100}%)`;
+            
+            // Update captions - fade effect
+            captions.forEach((caption, i) => {
+                if (caption) {
+                    if (i === index) {
+                        caption.classList.remove('hidden');
+                        caption.style.opacity = '0';
+                        setTimeout(() => {
+                            caption.style.opacity = '1';
+                        }, 50);
+                    } else {
+                        caption.classList.add('hidden');
+                        caption.style.opacity = '0';
+                    }
+                }
+            });
+            
+            // Update active dot
+            dots.forEach((dot, i) => {
+                if (i === index) {
+                    dot.setAttribute('data-active', 'true');
+                    dot.classList.add('bg-[#0EA5E9]');
+                    dot.classList.remove('bg-white/50');
+                } else {
+                    dot.setAttribute('data-active', 'false');
+                    dot.classList.remove('bg-[#0EA5E9]');
+                    dot.classList.add('bg-white/50');
+                }
+            });
+        }
+        
+        // Next slide
+        function nextSlide() {
+            currentIndex = (currentIndex + 1) % totalSlides;
+            updateCarousel(currentIndex);
+            resetAutoPlay();
+        }
+        
+        // Previous slide
+        function prevSlide() {
+            currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+            updateCarousel(currentIndex);
+            resetAutoPlay();
+        }
+        
+        // Reset autoplay timer
+        function resetAutoPlay() {
+            clearInterval(autoPlayInterval);
+            autoPlayInterval = setInterval(nextSlide, 6000);
+        }
+        
+        // Event listeners - only if buttons exist
+        if (nextBtn) nextBtn.addEventListener('click', nextSlide);
+        if (prevBtn) prevBtn.addEventListener('click', prevSlide);
+        
+        // Dot click navigation
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                currentIndex = index;
+                updateCarousel(currentIndex);
+                resetAutoPlay();
+            });
+        });
+        
+        // Start autoplay
+        autoPlayInterval = setInterval(nextSlide, 6000);
+        
+        // Pause autoplay on hover
+        const carouselContainer = document.querySelector('.relative.w-full.overflow-hidden');
+        if (carouselContainer) {
+            carouselContainer.addEventListener('mouseenter', () => {
+                clearInterval(autoPlayInterval);
+            });
+            
+            carouselContainer.addEventListener('mouseleave', () => {
+                autoPlayInterval = setInterval(nextSlide, 6000);
+            });
+        }
+        
+        // Set initial caption
+        if (caption1) caption1.classList.remove('hidden');
+        if (caption2) caption2.classList.add('hidden');
+        if (caption3) caption3.classList.add('hidden');
+        
+        // Set initial dot
+        if (dots[0]) {
+            dots[0].setAttribute('data-active', 'true');
+            dots[0].classList.add('bg-[#0EA5E9]');
+            dots[0].classList.remove('bg-white/50');
+        }
+        
+        // Add transition styles
+        captions.forEach(caption => {
+            if (caption) {
+                caption.style.transition = 'opacity 0.4s ease';
+            }
+        });
+    });
+</script>
+
+<style>
+    .caption-content {
+        transition: opacity 0.4s ease;
+    }
+    
+    .dot {
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+    
+    .dot[data-active="true"] {
+        width: 16px;
+        background-color: #0EA5E9;
+    }
+    
+    @media (min-width: 768px) {
+        .dot[data-active="true"] {
+            width: 24px;
+        }
+    }
+</style>
 <!-- Bishop's Welcome Section -->
 <section class="py-16 md:py-20 bg-white">
     <div class="max-w-7xl mx-auto px-5">

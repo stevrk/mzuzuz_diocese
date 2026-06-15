@@ -17,15 +17,16 @@
 <nav class="bg-white shadow-md sticky top-0 z-50">
     <div class="max-w-7xl mx-auto px-5">
         
-        <!-- DESKTOP LAYOUT (xl and above - 1200px+) - Logo Centered Top, Menu Below -->
-        <div class="hidden xl:block">
-            <!-- Logo Section - Centered Top -->
-            <div class="flex flex-col items-center justify-center py-5 border-b border-gray-100">
+        <!-- DESKTOP LAYOUT (lg and above - 1024px+) -->
+        <div class="hidden lg:block">
+            <!-- Top Row: Logo Left | Donate & Search Right -->
+            <div class="flex justify-between items-center py-4">
+                <!-- Logo Section - Left -->
                 <div class="flex items-center gap-3">
                     <img src="{{ asset('images/logo.png') }}"
                          class="w-16 h-16 md:w-20 md:h-20 object-contain"
                          alt="Diocese of Mzuzu Logo">
-                    <div class="text-center">
+                    <div>
                         <h1 class="font-serif font-bold text-xl sm:text-2xl md:text-3xl text-[#1E3A5F]">
                             Catholic <span class="text-[#0EA5E9]">Diocese of Mzuzu</span>
                         </h1>
@@ -34,62 +35,15 @@
                         </p>
                     </div>
                 </div>
-            </div>
-            
-            <!-- Desktop Menu - Below Logo -->
-            <div class="flex justify-between items-center py-3">
-                <ul class="flex gap-6 xl:gap-8 font-bold text-gray-700 mx-auto">
-                    <li><a href="{{ route('home') }}" class="hover:text-[#0EA5E9] transition {{ request()->routeIs('home') ? 'text-[#0EA5E9]' : '' }}">Home</a></li>
-
-                    <!-- About Dropdown -->
-                    <li class="relative">
-                        <button id="aboutBtn" class="flex items-center gap-1 hover:text-[#0EA5E9] transition focus:outline-none font-bold">
-                            About <i id="aboutArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
-                        </button>
-                        <div id="aboutDropdown" class="absolute top-full left-0 bg-white shadow-lg rounded-lg w-48 py-2 hidden z-50 mt-1">
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium">History</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium">Mission & Vision</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium">Bishop's Profile</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium">Clergy Directory</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium">Deaneries</a>
-                        </div>
-                    </li>
-
-                    <!-- Directorates Dropdown -->
-                    <li class="relative">
-                        <button id="directoratesBtn" class="flex items-center gap-1 hover:text-[#0EA5E9] transition focus:outline-none font-bold">
-                            Directorates <i id="directoratesArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
-                        </button>
-                        <div id="directoratesDropdown" class="absolute top-full left-0 bg-white shadow-lg rounded-lg w-56 py-2 hidden z-50 mt-1">
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium">Social Development</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium">Pastoral Directorate</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium">Finance & Administration</a>
-                        </div>
-                    </li>
-
-                    <li><a href="#" class="hover:text-[#0EA5E9] transition font-bold">Parishes</a></li>
-                    <li><a href="#" class="hover:text-[#0EA5E9] transition font-bold">News & Events</a></li>
-                    <li><a href="#" class="hover:text-[#0EA5E9] transition font-bold">Vacancies</a></li>
-
-                    <!-- Services Dropdown -->
-                    <li class="relative">
-                        <button id="servicesBtn" class="flex items-center gap-1 hover:text-[#0EA5E9] transition focus:outline-none font-bold">
-                            Services <i id="servicesArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
-                        </button>
-                        <div id="servicesDropdown" class="absolute top-full left-0 bg-white shadow-lg rounded-lg w-48 py-2 hidden z-50 mt-1">
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium">Online Donations</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium">Mass Intentions</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium">Event Registration</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium">Download Centre</a>
-                        </div>
-                    </li>
-
-                    <li><a href="#" class="hover:text-[#0EA5E9] transition font-bold">Contact</a></li>
-                </ul>
-
-                <!-- Donate Button & Search -->
+                
+                <!-- Donate Button & Search - Right -->
                 <div class="flex items-center gap-4">
-                    <i class="fas fa-search text-gray-500 cursor-pointer hover:text-[#0EA5E9] transition"></i>
+                    <div class="relative">
+                        <input type="text" 
+                               placeholder="Search..." 
+                               class="px-3 py-2 rounded-lg border border-gray-300 text-gray-800 text-sm w-56 focus:outline-none focus:ring-2 focus:ring-[#0EA5E9] focus:border-transparent">
+                        <i class="fas fa-search absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 text-sm"></i>
+                    </div>
                     <a href="#" class="bg-[#0EA5E9] text-white px-5 py-2 rounded-full font-bold hover:bg-[#0284C7] transition shadow-md flex items-center gap-2">
                         <i class="fas fa-heart"></i> Donate
                     </a>
@@ -97,15 +51,69 @@
             </div>
         </div>
         
-        <!-- MOBILE/TABLET LAYOUT (below xl - less than 1200px) - Logo and Hamburger in same row -->
-        <div class="xl:hidden flex justify-between items-center h-20">
+        <!-- Desktop Menu - Blue Background (lg and above) -->
+        <div class="hidden lg:block bg-[#0EA5E9] rounded-lg mt-2 mb-2">
+            <div class="flex justify-center py-3">
+                <ul class="flex gap-6 xl:gap-8 font-bold text-white">
+                    <li><a href="{{ route('home') }}" class="hover:text-[#1E3A5F] transition {{ request()->routeIs('home') ? 'text-[#1E3A5F]' : '' }}">Home</a></li>
+
+                    <!-- About Dropdown -->
+                    <li class="relative">
+                        <button id="aboutBtn" class="flex items-center gap-1 hover:text-[#1E3A5F] transition focus:outline-none font-bold">
+                            About <i id="aboutArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
+                        </button>
+                        <div id="aboutDropdown" class="absolute top-full left-0 bg-white shadow-lg rounded-lg w-48 py-2 hidden z-50 mt-1">
+                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">History</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Mission & Vision</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Bishop's Profile</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Clergy Directory</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Deaneries</a>
+                        </div>
+                    </li>
+
+                    <!-- Directorates Dropdown -->
+                    <li class="relative">
+                        <button id="directoratesBtn" class="flex items-center gap-1 hover:text-[#1E3A5F] transition focus:outline-none font-bold">
+                            Directorates <i id="directoratesArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
+                        </button>
+                        <div id="directoratesDropdown" class="absolute top-full left-0 bg-white shadow-lg rounded-lg w-56 py-2 hidden z-50 mt-1">
+                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Social Development</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Pastoral Directorate</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Finance & Administration</a>
+                        </div>
+                    </li>
+
+                    <li><a href="#" class="hover:text-[#1E3A5F] transition font-bold">Parishes</a></li>
+                    <li><a href="#" class="hover:text-[#1E3A5F] transition font-bold">News & Events</a></li>
+                    <li><a href="#" class="hover:text-[#1E3A5F] transition font-bold">Vacancies</a></li>
+
+                    <!-- Services Dropdown -->
+                    <li class="relative">
+                        <button id="servicesBtn" class="flex items-center gap-1 hover:text-[#1E3A5F] transition focus:outline-none font-bold">
+                            Services <i id="servicesArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
+                        </button>
+                        <div id="servicesDropdown" class="absolute top-full left-0 bg-white shadow-lg rounded-lg w-48 py-2 hidden z-50 mt-1">
+                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Online Donations</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Mass Intentions</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Event Registration</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Download Centre</a>
+                        </div>
+                    </li>
+
+                    <li><a href="#" class="hover:text-[#1E3A5F] transition font-bold">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- MOBILE/TABLET LAYOUT (below lg - less than 1024px) -->
+        <div class="lg:hidden flex justify-between items-center h-20">
             <!-- Logo Section -->
             <div class="flex items-center gap-3">
                 <img src="{{ asset('images/logo.png') }}"
                      class="w-12 h-12 object-contain"
                      alt="Diocese of Mzuzu Logo">
                 <div>
-                   <h1 class="font-serif font-bold text-base xs:text-lg sm:text-xl text-[#1E3A5F] leading-tight">
+                    <h1 class="font-serif font-bold text-base xs:text-lg sm:text-xl text-[#1E3A5F] leading-tight">
                         Catholic <span class="text-[#0EA5E9]">Diocese of Mzuzu</span>
                     </h1>
                     <p class="text-xs text-gray-500 italic font-serif tracking-wide">
@@ -114,82 +122,119 @@
                 </div>
             </div>
 
-            <!-- Mobile Menu Button -->
+            <!-- Mobile Menu Button - Hamburger -->
             <div>
-                <button id="mobileMenuBtn" class="text-[#1E3A5F] text-2xl focus:outline-none w-8 h-8 flex items-center justify-center">
+                <button id="hamburgerBtn" class="text-[#1E3A5F] text-2xl focus:outline-none w-8 h-8 flex items-center justify-center">
                     <i id="mobileMenuIcon" class="fas fa-bars transition-all duration-200"></i>
                 </button>
             </div>
         </div>
     </div>
+</nav>
 
-    <!-- Mobile/Tab Dropdown Menu -->
-    <div id="mobileMenu" class="hidden xl:hidden bg-white border-t border-gray-100 py-4 px-5 shadow-lg">
-        <div class="flex flex-col space-y-3">
-            <a href="{{ route('home') }}" class="py-2 text-gray-700 hover:text-[#0EA5E9] font-bold">Home</a>
-
-            <!-- Mobile About Accordion -->
-            <div>
-                <button id="mobileAboutBtn" class="w-full text-left py-2 text-gray-700 hover:text-[#0EA5E9] font-bold flex justify-between items-center">
-                    About <i id="mobileAboutArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
-                </button>
-                <div id="mobileAboutDropdown" class="hidden pl-4 flex flex-col space-y-2 mt-1">
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">History</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Mission & Vision</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Bishop's Profile</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Clergy Directory</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Deaneries</a>
+<!-- Mobile Menu Panel (Slide-in from right) -->
+<div id="mobileMenu" class="mobile-menu">
+    <div class="flex flex-col h-full">
+        <!-- Fixed Header -->
+        <div class="p-6 pb-4 border-b">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full overflow-hidden bg-[#0EA5E9] flex items-center justify-center">
+                        <img src="{{ asset('images/logo.png') }}" alt="Logo" class="w-full h-full object-cover">
+                    </div>
+                    <h2 class="text-xl font-bold text-[#1E3A5F]">Menu</h2>
                 </div>
-            </div>
-
-            <!-- Mobile Directorates Accordion -->
-            <div>
-                <button id="mobileDirectoratesBtn" class="w-full text-left py-2 text-gray-700 hover:text-[#0EA5E9] font-bold flex justify-between items-center">
-                    Directorates <i id="mobileDirectoratesArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
+                <button id="closeMenu" class="text-gray-600 hover:text-[#0EA5E9] transition">
+                    <i class="fas fa-times text-2xl"></i>
                 </button>
-                <div id="mobileDirectoratesDropdown" class="hidden pl-4 flex flex-col space-y-2 mt-1">
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Social Development</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Pastoral Directorate</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Finance & Administration</a>
+            </div>
+        </div>
+        
+        <!-- Scrollable Content Area -->
+        <div class="flex-1 overflow-y-auto">
+            <div class="p-6">
+                <!-- Mobile Search Bar in Menu -->
+                <div class="mb-6 pb-6 border-b">
+                    <div class="relative">
+                        <i class="fas fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 text-sm"></i>
+                        <input type="text" 
+                               placeholder="Search..." 
+                               class="w-full pl-10 pr-4 py-2.5 rounded-lg border border-gray-200 text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#0EA5E9] focus:border-transparent bg-gray-50">
+                    </div>
                 </div>
-            </div>
-
-            <a href="#" class="py-2 text-gray-700 hover:text-[#0EA5E9] font-bold">Parishes</a>
-            <a href="#" class="py-2 text-gray-700 hover:text-[#0EA5E9] font-bold">News & Events</a>
-            <a href="#" class="py-2 text-gray-700 hover:text-[#0EA5E9] font-bold">Vacancies</a>
-
-            <!-- Mobile Services Accordion -->
-            <div>
-                <button id="mobileServicesBtn" class="w-full text-left py-2 text-gray-700 hover:text-[#0EA5E9] font-bold flex justify-between items-center">
-                    Services <i id="mobileServicesArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
-                </button>
-                <div id="mobileServicesDropdown" class="hidden pl-4 flex flex-col space-y-2 mt-1">
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Online Donations</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Mass Intentions</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Event Registration</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Download Centre</a>
-                </div>
-            </div>
-
-            <a href="#" class="py-2 text-gray-700 hover:text-[#0EA5E9] font-bold">Contact</a>
-
-            <!-- Donate Button for Mobile -->
-            <div class="border-t border-gray-100 pt-3 mt-2">
-                <a href="#" class="block bg-[#0EA5E9] text-white px-5 py-2 rounded-full font-bold text-center">
-                    <i class="fas fa-heart mr-2"></i> Donate
-                </a>
-            </div>
-            
-            <!-- Search for Mobile -->
-            <div class="pt-2">
-                <div class="flex items-center gap-2 text-gray-500">
-                    <i class="fas fa-search"></i>
-                    <span class="text-sm">Search</span>
+                
+                <!-- Navigation Links -->
+                <ul class="space-y-3 mb-6">
+                    <li><a href="{{ route('home') }}" class="mobile-nav-link flex items-center gap-3 py-2 px-3 rounded-lg transition {{ request()->routeIs('home') ? 'bg-sky-50 text-[#0EA5E9]' : 'text-gray-800 hover:bg-sky-50 hover:text-[#0EA5E9]' }}"><i class="fas fa-home w-5 text-[#0EA5E9]"></i><span>Home</span></a></li>
+                    
+                    <!-- Mobile About Accordion -->
+                    <li>
+                        <div class="mobile-dropdown-header flex items-center justify-between py-2 px-3 rounded-lg cursor-pointer transition text-gray-800 hover:bg-sky-50 hover:text-[#0EA5E9]" onclick="toggleMobileDropdown(this)">
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-info-circle w-5 text-[#0EA5E9]"></i>
+                                <span>About</span>
+                            </div>
+                            <i class="fas fa-chevron-down text-xs transition-transform"></i>
+                        </div>
+                        <ul class="mobile-dropdown-content ml-4 mt-2 space-y-2 hidden">
+                            <li><a href="#" class="mobile-nav-link block py-2 px-3 rounded-lg transition text-gray-600 hover:bg-sky-50 hover:text-[#0EA5E9]">History</a></li>
+                            <li><a href="#" class="mobile-nav-link block py-2 px-3 rounded-lg transition text-gray-600 hover:bg-sky-50 hover:text-[#0EA5E9]">Mission & Vision</a></li>
+                            <li><a href="#" class="mobile-nav-link block py-2 px-3 rounded-lg transition text-gray-600 hover:bg-sky-50 hover:text-[#0EA5E9]">Bishop's Profile</a></li>
+                            <li><a href="#" class="mobile-nav-link block py-2 px-3 rounded-lg transition text-gray-600 hover:bg-sky-50 hover:text-[#0EA5E9]">Clergy Directory</a></li>
+                            <li><a href="#" class="mobile-nav-link block py-2 px-3 rounded-lg transition text-gray-600 hover:bg-sky-50 hover:text-[#0EA5E9]">Deaneries</a></li>
+                        </ul>
+                    </li>
+                    
+                    <!-- Mobile Directorates Accordion -->
+                    <li>
+                        <div class="mobile-dropdown-header flex items-center justify-between py-2 px-3 rounded-lg cursor-pointer transition text-gray-800 hover:bg-sky-50 hover:text-[#0EA5E9]" onclick="toggleMobileDropdown(this)">
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-building w-5 text-[#0EA5E9]"></i>
+                                <span>Directorates</span>
+                            </div>
+                            <i class="fas fa-chevron-down text-xs transition-transform"></i>
+                        </div>
+                        <ul class="mobile-dropdown-content ml-4 mt-2 space-y-2 hidden">
+                            <li><a href="#" class="mobile-nav-link block py-2 px-3 rounded-lg transition text-gray-600 hover:bg-sky-50 hover:text-[#0EA5E9]">Social Development</a></li>
+                            <li><a href="#" class="mobile-nav-link block py-2 px-3 rounded-lg transition text-gray-600 hover:bg-sky-50 hover:text-[#0EA5E9]">Pastoral Directorate</a></li>
+                            <li><a href="#" class="mobile-nav-link block py-2 px-3 rounded-lg transition text-gray-600 hover:bg-sky-50 hover:text-[#0EA5E9]">Finance & Administration</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="#" class="mobile-nav-link flex items-center gap-3 py-2 px-3 rounded-lg transition text-gray-800 hover:bg-sky-50 hover:text-[#0EA5E9]"><i class="fas fa-church w-5 text-[#0EA5E9]"></i><span>Parishes</span></a></li>
+                    <li><a href="#" class="mobile-nav-link flex items-center gap-3 py-2 px-3 rounded-lg transition text-gray-800 hover:bg-sky-50 hover:text-[#0EA5E9]"><i class="fas fa-newspaper w-5 text-[#0EA5E9]"></i><span>News & Events</span></a></li>
+                    <li><a href="#" class="mobile-nav-link flex items-center gap-3 py-2 px-3 rounded-lg transition text-gray-800 hover:bg-sky-50 hover:text-[#0EA5E9]"><i class="fas fa-briefcase w-5 text-[#0EA5E9]"></i><span>Vacancies</span></a></li>
+                    
+                    <!-- Mobile Services Accordion -->
+                    <li>
+                        <div class="mobile-dropdown-header flex items-center justify-between py-2 px-3 rounded-lg cursor-pointer transition text-gray-800 hover:bg-sky-50 hover:text-[#0EA5E9]" onclick="toggleMobileDropdown(this)">
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-cogs w-5 text-[#0EA5E9]"></i>
+                                <span>Services</span>
+                            </div>
+                            <i class="fas fa-chevron-down text-xs transition-transform"></i>
+                        </div>
+                        <ul class="mobile-dropdown-content ml-4 mt-2 space-y-2 hidden">
+                            <li><a href="#" class="mobile-nav-link block py-2 px-3 rounded-lg transition text-gray-600 hover:bg-sky-50 hover:text-[#0EA5E9]">Online Donations</a></li>
+                            <li><a href="#" class="mobile-nav-link block py-2 px-3 rounded-lg transition text-gray-600 hover:bg-sky-50 hover:text-[#0EA5E9]">Mass Intentions</a></li>
+                            <li><a href="#" class="mobile-nav-link block py-2 px-3 rounded-lg transition text-gray-600 hover:bg-sky-50 hover:text-[#0EA5E9]">Event Registration</a></li>
+                            <li><a href="#" class="mobile-nav-link block py-2 px-3 rounded-lg transition text-gray-600 hover:bg-sky-50 hover:text-[#0EA5E9]">Download Centre</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="#" class="mobile-nav-link flex items-center gap-3 py-2 px-3 rounded-lg transition text-gray-800 hover:bg-sky-50 hover:text-[#0EA5E9]"><i class="fas fa-envelope w-5 text-[#0EA5E9]"></i><span>Contact</span></a></li>
+                </ul>
+                
+                <!-- Donate Button for Mobile -->
+                <div class="border-t border-gray-100 pt-3 mt-2">
+                    <a href="#" class="block bg-[#0EA5E9] text-white px-5 py-2 rounded-full font-bold text-center hover:bg-[#0284C7] transition">
+                        <i class="fas fa-heart mr-2"></i> Donate
+                    </a>
                 </div>
             </div>
         </div>
     </div>
-</nav>
+</div>
 
 <script>
     // ─── Desktop Dropdowns ───────────────────────────────────────────────────────
@@ -236,67 +281,16 @@
         }
     });
 
-    // ─── Mobile Menu Toggle (hamburger ↔ X) ─────────────────────────────────────
-
-    var mobileMenuBtn  = document.getElementById('mobileMenuBtn');
-    var mobileMenu     = document.getElementById('mobileMenu');
-    var mobileMenuIcon = document.getElementById('mobileMenuIcon');
-
-    if (mobileMenuBtn && mobileMenu && mobileMenuIcon) {
-        mobileMenuBtn.addEventListener('click', function(e) {
-            e.stopPropagation();
-
-            var isOpen = !mobileMenu.classList.contains('hidden');
-
-            if (isOpen) {
-                mobileMenu.classList.add('hidden');
-                mobileMenuIcon.className = 'fas fa-bars transition-all duration-200';
-            } else {
-                mobileMenu.classList.remove('hidden');
-                mobileMenuIcon.className = 'fas fa-times transition-all duration-200';
-            }
-        });
-
-        document.addEventListener('click', function(e) {
-            if (!mobileMenu.classList.contains('hidden') &&
-                !mobileMenu.contains(e.target) &&
-                !mobileMenuBtn.contains(e.target)) {
-                mobileMenu.classList.add('hidden');
-                mobileMenuIcon.className = 'fas fa-bars transition-all duration-200';
-            }
-        });
-
-        mobileMenu.querySelectorAll('a').forEach(function(link) {
-            link.addEventListener('click', function() {
-                mobileMenu.classList.add('hidden');
-                mobileMenuIcon.className = 'fas fa-bars transition-all duration-200';
-            });
-        });
-    }
-
     // ─── Mobile Accordions ───────────────────────────────────────────────────────
-
-    function toggleMobileAccordion(name) {
-        var dropdown = document.getElementById('mobile' + name + 'Dropdown');
-        var arrow    = document.getElementById('mobile' + name + 'Arrow');
-        if (!dropdown || !arrow) return;
-
-        var isHidden = dropdown.classList.contains('hidden');
-        if (isHidden) {
-            dropdown.classList.remove('hidden');
-            arrow.classList.add('rotate-180');
+    function toggleMobileDropdown(element) {
+        const content = element.nextElementSibling;
+        const icon = element.querySelector('.fa-chevron-down');
+        
+        content.classList.toggle('hidden');
+        if (content.classList.contains('hidden')) {
+            icon.style.transform = 'rotate(0deg)';
         } else {
-            dropdown.classList.add('hidden');
-            arrow.classList.remove('rotate-180');
+            icon.style.transform = 'rotate(180deg)';
         }
     }
-
-    ['About', 'Directorates', 'Services'].forEach(function(name) {
-        var btn = document.getElementById('mobile' + name + 'Btn');
-        if (btn) {
-            btn.addEventListener('click', function() {
-                toggleMobileAccordion(name);
-            });
-        }
-    });
 </script>
