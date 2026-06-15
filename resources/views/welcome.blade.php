@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Home - Mzuzu Archdiocese')
+@section('title', 'Home - Mzuzu Diocese')
 
 @section('content')
 
