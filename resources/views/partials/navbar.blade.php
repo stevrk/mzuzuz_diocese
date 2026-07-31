@@ -57,17 +57,19 @@
                 <ul class="flex gap-6 xl:gap-8 font-bold text-white">
                     <li><a href="{{ route('home') }}" class="hover:text-[#1E3A5F] transition {{ request()->routeIs('home') ? 'text-[#1E3A5F]' : '' }}">Home</a></li>
 
-                    <!-- About Dropdown -->
+                   
+                  <!-- About Dropdown -->
                     <li class="relative">
                         <button id="aboutBtn" class="flex items-center gap-1 hover:text-[#1E3A5F] transition focus:outline-none font-bold">
                             About <i id="aboutArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
                         </button>
-                        <div id="aboutDropdown" class="absolute top-full left-0 bg-white shadow-lg rounded-lg w-48 py-2 hidden z-50 mt-1">
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">History</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Mission & Vision</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Bishop's Profile</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Clergy Directory</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Deaneries</a>
+                        <div id="aboutDropdown" class="absolute top-full left-0 bg-white shadow-lg rounded-lg w-56 py-2 hidden z-50 mt-1">
+                            <a href="{{ route('about.history') }}" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">History</a>
+                            <a href="{{ route('about.mission-vision') }}" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Mission & Vision</a>
+                            <a href="{{ route('about.organizational-structure') }}" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Organizational Structure</a>
+                            <a href="{{ route('about.bishop') }}" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Bishop's Profile</a>
+                            <a href="{{ route('about.clergy') }}" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Clergy Directory</a>
+                            <a href="{{ route('about.deaneries') }}" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Deaneries</a>
                         </div>
                     </li>
 
@@ -150,12 +152,12 @@
                     About <i id="mobileAboutArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
                 </button>
                 <div id="mobileAboutDropdown" class="hidden pl-4 flex flex-col space-y-2 mt-1">
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">History</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Mission & Vision</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Bishop's Profile</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Clergy Directory</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Deaneries</a>
-                </div>
+                    <a href="{{ route('about.history') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">History</a>
+                    <a href="{{ route('about.mission-vision') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Mission & Vision</a>
+                    <a href="{{ route('about.organizational-structure') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Organizational Structure</a>
+                    <a href="{{ route('about.bishop') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Bishop's Profile</a>
+                    <a href="{{ route('about.clergy') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Clergy Directory</a>
+                    <a href="{{ route('about.deaneries') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Deaneries</a>
             </div>
 
             <!-- Mobile Directorates Accordion -->
