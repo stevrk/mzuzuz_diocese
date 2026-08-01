@@ -44,7 +44,7 @@
                                class="px-3 py-2 rounded-lg border border-gray-300 text-gray-800 text-sm w-56 focus:outline-none focus:ring-2 focus:ring-[#0EA5E9] focus:border-transparent">
                         <i class="fas fa-search absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 text-sm"></i>
                     </div>
-                    <a href="#" class="bg-[#0EA5E9] text-white px-5 py-2 rounded-full font-bold hover:bg-[#0284C7] transition shadow-md flex items-center gap-2">
+                    <a href="{{ route('services.donations') }}" class="bg-[#0EA5E9] text-white px-5 py-2 rounded-full font-bold hover:bg-[#0284C7] transition shadow-md flex items-center gap-2">
                         <i class="fas fa-heart"></i> Donate
                     </a>
                 </div>
@@ -79,15 +79,16 @@
                             Directorates <i id="directoratesArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
                         </button>
                         <div id="directoratesDropdown" class="absolute top-full left-0 bg-white shadow-lg rounded-lg w-56 py-2 hidden z-50 mt-1">
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Social Development</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Pastoral Directorate</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Finance & Administration</a>
+                            <a href="{{ route('directorates.social-development') }}" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Social Development</a>
+                            <a href="{{ route('directorates.pastoral') }}" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Pastoral Directorate</a>
+                            <a href="{{ route('directorates.finance') }}" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Finance & Administration</a>
                         </div>
                     </li>
 
-                    <li><a href="#" class="hover:text-[#1E3A5F] transition font-bold">Parishes</a></li>
-                    <li><a href="#" class="hover:text-[#1E3A5F] transition font-bold">News & Events</a></li>
-                    <li><a href="#" class="hover:text-[#1E3A5F] transition font-bold">Vacancies</a></li>
+                   
+                    <li><a href="{{ route('news') }}" class="hover:text-[#1E3A5F] transition font-bold">News & Announcements</a></li>
+                    <li><a href="{{ route('events') }}" class="hover:text-[#1E3A5F] transition font-bold">Events</a></li>
+                    <li><a href="{{ route('vacancies') }}" class="hover:text-[#1E3A5F] transition font-bold">Vacancies</a></li>
 
                     <!-- Services Dropdown -->
                     <li class="relative">
@@ -95,14 +96,14 @@
                             Services <i id="servicesArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
                         </button>
                         <div id="servicesDropdown" class="absolute top-full left-0 bg-white shadow-lg rounded-lg w-48 py-2 hidden z-50 mt-1">
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Online Donations</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Mass Intentions</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Event Registration</a>
-                            <a href="#" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Download Centre</a>
+                            <a href="{{ route('services.donations') }}" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Online Donations</a>
+                            <a href="{{ route('services.mass-intentions') }}" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Mass Intentions</a>
+                            <a href="{{ route('services.event-registration') }}" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Event Registration</a>
+                            <a href="{{ route('services.downloads') }}" class="block px-4 py-2 hover:bg-sky-50 hover:text-[#0EA5E9] font-medium text-gray-700">Download Centre</a>
                         </div>
                     </li>
 
-                    <li><a href="#" class="hover:text-[#1E3A5F] transition font-bold">Contact</a></li>
+                    <li><a href="{{ route('contact') }}" class="hover:text-[#1E3A5F] transition font-bold">Contact</a></li>
                 </ul>
             </div>
         </div>
@@ -135,70 +136,72 @@
 
     <!-- Mobile Dropdown Menu (Vertical, not slide-in) -->
     <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-gray-100 py-4 px-5 shadow-lg">
-        <div class="flex flex-col space-y-3">
-            <!-- Mobile Search -->
-            <div class="relative mb-2">
-                <i class="fas fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 text-sm"></i>
-                <input type="text" 
-                       placeholder="Search..." 
-                       class="w-full pl-10 pr-4 py-2 rounded-lg border border-gray-200 text-gray-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#0EA5E9] focus:border-transparent">
-            </div>
-            
-            <a href="{{ route('home') }}" class="py-2 text-gray-700 hover:text-[#0EA5E9] font-bold">Home</a>
+    <div class="flex flex-col space-y-3">
+        
+        <!-- Mobile Search -->
+        <div class="relative mb-2">
+            <i class="fas fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 text-sm"></i>
+            <input type="text" 
+                   placeholder="Search..." 
+                   class="w-full pl-10 pr-4 py-2 rounded-lg border border-gray-200 text-gray-800 text-sm focus:outline-none focus:ring-2 focus:ring-[#0EA5E9] focus:border-transparent">
+        </div>
+        
+        <a href="{{ route('home') }}" class="py-2 text-gray-700 hover:text-[#0EA5E9] font-bold">Home</a>
 
-            <!-- Mobile About Accordion -->
-            <div>
-                <button id="mobileAboutBtn" class="w-full text-left py-2 text-gray-700 hover:text-[#0EA5E9] font-bold flex justify-between items-center">
-                    About <i id="mobileAboutArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
-                </button>
-                <div id="mobileAboutDropdown" class="hidden pl-4 flex flex-col space-y-2 mt-1">
-                    <a href="{{ route('about.history') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">History</a>
-                    <a href="{{ route('about.mission-vision') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Mission & Vision</a>
-                    <a href="{{ route('about.organizational-structure') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Organizational Structure</a>
-                    <a href="{{ route('about.bishop') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Bishop's Profile</a>
-                    <a href="{{ route('about.clergy') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Clergy Directory</a>
-                    <a href="{{ route('about.deaneries') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Deaneries</a>
-            </div>
-
-            <!-- Mobile Directorates Accordion -->
-            <div>
-                <button id="mobileDirectoratesBtn" class="w-full text-left py-2 text-gray-700 hover:text-[#0EA5E9] font-bold flex justify-between items-center">
-                    Directorates <i id="mobileDirectoratesArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
-                </button>
-                <div id="mobileDirectoratesDropdown" class="hidden pl-4 flex flex-col space-y-2 mt-1">
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Social Development</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Pastoral Directorate</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Finance & Administration</a>
-                </div>
-            </div>
-
-            <a href="#" class="py-2 text-gray-700 hover:text-[#0EA5E9] font-bold">Parishes</a>
-            <a href="#" class="py-2 text-gray-700 hover:text-[#0EA5E9] font-bold">News & Events</a>
-            <a href="#" class="py-2 text-gray-700 hover:text-[#0EA5E9] font-bold">Vacancies</a>
-
-            <!-- Mobile Services Accordion -->
-            <div>
-                <button id="mobileServicesBtn" class="w-full text-left py-2 text-gray-700 hover:text-[#0EA5E9] font-bold flex justify-between items-center">
-                    Services <i id="mobileServicesArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
-                </button>
-                <div id="mobileServicesDropdown" class="hidden pl-4 flex flex-col space-y-2 mt-1">
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Online Donations</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Mass Intentions</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Event Registration</a>
-                    <a href="#" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Download Centre</a>
-                </div>
-            </div>
-
-            <a href="#" class="py-2 text-gray-700 hover:text-[#0EA5E9] font-bold">Contact</a>
-
-            <!-- Donate Button for Mobile -->
-            <div class="border-t border-gray-100 pt-3 mt-2">
-                <a href="#" class="block bg-[#0EA5E9] text-white px-5 py-2 rounded-full font-bold text-center">
-                    <i class="fas fa-heart mr-2"></i> Donate
-                </a>
+        <!-- Mobile About Accordion -->
+        <div>
+            <button id="mobileAboutBtn" class="w-full text-left py-2 text-gray-700 hover:text-[#0EA5E9] font-bold flex justify-between items-center">
+                About <i id="mobileAboutArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
+            </button>
+            <div id="mobileAboutDropdown" class="hidden pl-4 flex flex-col space-y-2 mt-1">
+                <a href="{{ route('about.history') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">History</a>
+                <a href="{{ route('about.mission-vision') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Mission & Vision</a>
+                <a href="{{ route('about.organizational-structure') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Organizational Structure</a>
+                <a href="{{ route('about.bishop') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Bishop's Profile</a>
+                <a href="{{ route('about.clergy') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Clergy Directory</a>
+                <a href="{{ route('about.deaneries') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Deaneries</a>
             </div>
         </div>
+
+        <!-- Mobile Directorates Accordion -->
+        <div>
+            <button id="mobileDirectoratesBtn" class="w-full text-left py-2 text-gray-700 hover:text-[#0EA5E9] font-bold flex justify-between items-center">
+                Directorates <i id="mobileDirectoratesArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
+            </button>
+            <div id="mobileDirectoratesDropdown" class="hidden pl-4 flex flex-col space-y-2 mt-1">
+                <a href="{{ route('directorates.social-development') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Social Development</a>
+                <a href="{{ route('directorates.pastoral') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Pastoral Directorate</a>
+                <a href="{{ route('directorates.finance') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Finance & Administration</a>
+            </div>
+        </div>
+
+        <a href="{{ route('news') }}" class="py-2 text-gray-700 hover:text-[#0EA5E9] font-bold">News & Announcements</a>
+        <a href="{{ route('events') }}" class="py-2 text-gray-700 hover:text-[#0EA5E9] font-bold">Events</a>
+        <a href="{{ route('vacancies') }}" class="py-2 text-gray-700 hover:text-[#0EA5E9] font-bold">Vacancies</a>
+
+        <!-- Mobile Services Accordion -->
+        <div>
+            <button id="mobileServicesBtn" class="w-full text-left py-2 text-gray-700 hover:text-[#0EA5E9] font-bold flex justify-between items-center">
+                Services <i id="mobileServicesArrow" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
+            </button>
+            <div id="mobileServicesDropdown" class="hidden pl-4 flex flex-col space-y-2 mt-1">
+                <a href="{{ route('services.donations') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Online Donations</a>
+                <a href="{{ route('services.mass-intentions') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Mass Intentions</a>
+                <a href="{{ route('services.event-registration') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Event Registration</a>
+                <a href="{{ route('services.downloads') }}" class="py-1 text-gray-500 hover:text-[#0EA5E9] text-sm font-medium">Download Centre</a>
+            </div>
+        </div>
+
+        <a href="{{ route('contact') }}" class="py-2 text-gray-700 hover:text-[#0EA5E9] font-bold">Contact</a>
+
+        <!-- Donate Button for Mobile -->
+        <div class="border-t border-gray-100 pt-3 mt-2">
+            <a href="{{ route('services.donations') }}" class="block bg-[#0EA5E9] text-white px-5 py-2 rounded-full font-bold text-center">
+                <i class="fas fa-heart mr-2"></i> Donate
+            </a>
+        </div>
     </div>
+</div>
 </nav>
 
 <script>

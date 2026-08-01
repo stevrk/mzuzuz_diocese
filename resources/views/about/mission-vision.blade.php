@@ -8,13 +8,6 @@
 <section class="py-16 md:py-20 bg-white">
     <div class="max-w-5xl mx-auto px-5">
         
-        <!-- Hero Image Section -->
-        <div class="mb-12 rounded-2xl overflow-hidden shadow-2xl">
-            <img src="{{ asset('images/carousel/carousel2.jpg') }}" 
-                 alt="Mission & Vision of Mzuzu Diocese" 
-                 class="w-full h-64 md:h-[400px] object-cover">
-        </div>
-        
         <!-- Page Title -->
         <div class="mb-12 text-center">
             <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif text-[#1E3A5F] mb-4">
@@ -106,12 +99,7 @@
             </div>
         </div>
         
-        <!-- Back Button -->
-        <div class="mt-10 text-center">
-            <a href="{{ route('home') }}" class="inline-flex items-center text-[#0EA5E9] font-semibold hover:text-[#0284C7] transition">
-                <i class="fas fa-arrow-left mr-2"></i> Back to Home
-            </a>
-        </div>
+       
         
     </div>
 </section>

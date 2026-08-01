@@ -26,102 +26,40 @@
             </p>
         </div>
         
-        <!-- Introduction -->
-        <div class="mb-12">
-            <p class="text-gray-600 leading-relaxed text-lg">
-                The Catholic Diocese of Mzuzu has a rich history rooted in faith, service, and community development. 
-                From its humble beginnings to its present role as a beacon of hope in northern Malawi, 
-                the Diocese continues to grow and serve the people of God.
+        <!-- History Content -->
+        <div class="prose prose-lg max-w-none">
+            <p class="text-gray-600 leading-relaxed">
+                The Catholic Diocese of Mzuzu was established in <strong>1978</strong>, separating from the Archdiocese of Lilongwe. 
+                It was created to better serve the Catholic faithful in the northern region of Malawi, 
+                bringing the Church closer to the people in this area.
             </p>
-        </div>
-        
-        <!-- Timeline / Key Events -->
-        <div class="space-y-8">
             
-            <!-- Event 1 -->
-            <div class="flex flex-col md:flex-row gap-6 pb-8 border-b border-gray-100">
-                <div class="md:w-1/4">
-                    <div class="bg-[#0EA5E9]/10 text-[#0EA5E9] font-bold text-2xl px-4 py-2 rounded-lg inline-block">
-                        1978
-                    </div>
-                </div>
-                <div class="md:w-3/4">
-                    <h3 class="text-xl font-bold text-[#1E3A5F] mb-2">Establishment of the Diocese</h3>
-                    <p class="text-gray-600 leading-relaxed">
-                        The Diocese of Mzuzu was established on [insert date], separating from the Archdiocese of Lilongwe. 
-                        It was created to better serve the Catholic faithful in the northern region of Malawi.
-                    </p>
-                </div>
-            </div>
+            <p class="text-gray-600 leading-relaxed mt-4">
+                During the <strong>1980s</strong>, the Diocese experienced significant growth with the establishment of 
+                new parishes, schools, and healthcare facilities. The Church became a cornerstone of 
+                community development in northern Malawi, providing essential services and spiritual guidance 
+                to the growing Catholic population.
+            </p>
             
-            <!-- Event 2 -->
-            <div class="flex flex-col md:flex-row gap-6 pb-8 border-b border-gray-100">
-                <div class="md:w-1/4">
-                    <div class="bg-[#0EA5E9]/10 text-[#0EA5E9] font-bold text-2xl px-4 py-2 rounded-lg inline-block">
-                        1980s
-                    </div>
-                </div>
-                <div class="md:w-3/4">
-                    <h3 class="text-xl font-bold text-[#1E3A5F] mb-2">Growth and Development</h3>
-                    <p class="text-gray-600 leading-relaxed">
-                        During this decade, the Diocese experienced significant growth with the establishment of 
-                        new parishes, schools, and healthcare facilities. The Church became a cornerstone of 
-                        community development in northern Malawi.
-                    </p>
-                </div>
-            </div>
+            <p class="text-gray-600 leading-relaxed mt-4">
+                In the <strong>1990s</strong>, the Diocese focused on strengthening pastoral services, youth programs, and social outreach. 
+                New ministries were established to address the changing needs of the community, and the Church 
+                continued to grow in its mission of evangelization and service.
+            </p>
             
-            <!-- Event 3 -->
-            <div class="flex flex-col md:flex-row gap-6 pb-8 border-b border-gray-100">
-                <div class="md:w-1/4">
-                    <div class="bg-[#0EA5E9]/10 text-[#0EA5E9] font-bold text-2xl px-4 py-2 rounded-lg inline-block">
-                        1990s
-                    </div>
-                </div>
-                <div class="md:w-3/4">
-                    <h3 class="text-xl font-bold text-[#1E3A5F] mb-2">Strengthening Pastoral Services</h3>
-                    <p class="text-gray-600 leading-relaxed">
-                        The Diocese focused on strengthening pastoral services, youth programs, and social outreach. 
-                        New ministries were established to address the changing needs of the community.
-                    </p>
-                </div>
-            </div>
+            <p class="text-gray-600 leading-relaxed mt-4">
+                The <strong>2000s</strong> brought expansion and modernization as the Diocese embraced new technologies 
+                and expanded its outreach programs. Catholic education and healthcare services were strengthened, 
+                and new partnerships were formed to support community development and social transformation.
+            </p>
             
-            <!-- Event 4 -->
-            <div class="flex flex-col md:flex-row gap-6 pb-8 border-b border-gray-100">
-                <div class="md:w-1/4">
-                    <div class="bg-[#0EA5E9]/10 text-[#0EA5E9] font-bold text-2xl px-4 py-2 rounded-lg inline-block">
-                        2000s
-                    </div>
-                </div>
-                <div class="md:w-3/4">
-                    <h3 class="text-xl font-bold text-[#1E3A5F] mb-2">Expansion and Modernization</h3>
-                    <p class="text-gray-600 leading-relaxed">
-                        The Diocese embraced new technologies and expanded its outreach programs. 
-                        Catholic education and healthcare services were strengthened, and new partnerships 
-                        were formed to support community development.
-                    </p>
-                </div>
-            </div>
-            
-            <!-- Event 5 -->
-            <div class="flex flex-col md:flex-row gap-6">
-                <div class="md:w-1/4">
-                    <div class="bg-[#0EA5E9]/10 text-[#0EA5E9] font-bold text-2xl px-4 py-2 rounded-lg inline-block">
-                        Present
-                    </div>
-                </div>
-                <div class="md:w-3/4">
-                    <h3 class="text-xl font-bold text-[#1E3A5F] mb-2">A Vibrant Faith Community</h3>
-                    <p class="text-gray-600 leading-relaxed">
-                        Today, the Diocese of Mzuzu continues to serve as a vibrant faith community, 
-                        with numerous parishes, schools, health centers, and social programs. 
-                        Under the leadership of Bishop Yohane Suzgo Nyirenda, the Diocese remains 
-                        committed to evangelization, education, and social transformation.
-                    </p>
-                </div>
-            </div>
-            
+            <p class="text-gray-600 leading-relaxed mt-4">
+                <strong>Today</strong>, the Diocese of Mzuzu continues to serve as a vibrant faith community, 
+                with numerous parishes, schools, health centers, and social programs. 
+                Under the leadership of Bishop Yohane Suzgo Nyirenda, the Diocese remains 
+                committed to evangelization, education, and social transformation, walking together 
+                in faith and service.
+            </p>
         </div>
         
         <!-- Quick Facts -->
