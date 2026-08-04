@@ -19,8 +19,6 @@
             </p>
         </div>
         
-        
-        
         <!-- Email Subscription for Vacancy Alerts -->
         <div class="mb-12 bg-[#0EA5E9]/5 rounded-2xl p-6 sm:p-8 border border-[#0EA5E9]/20">
             <div class="flex flex-col md:flex-row items-center gap-4">
@@ -39,143 +37,23 @@
             </div>
         </div>
         
-        <!-- Category Tabs -->
-        <div class="flex flex-wrap justify-center gap-3 mb-10">
-            <button class="category-tab active bg-[#0EA5E9] text-white px-6 py-2 rounded-full font-bold text-sm hover:bg-[#0284C7] transition shadow-md" data-category="all">
-                All
-            </button>
-            <button class="category-tab bg-gray-200 text-gray-700 px-6 py-2 rounded-full font-bold text-sm hover:bg-[#0EA5E9] hover:text-white transition" data-category="schools">
-                Schools
-            </button>
-            <button class="category-tab bg-gray-200 text-gray-700 px-6 py-2 rounded-full font-bold text-sm hover:bg-[#0EA5E9] hover:text-white transition" data-category="healthcare">
-                Healthcare
-            </button>
-            <button class="category-tab bg-gray-200 text-gray-700 px-6 py-2 rounded-full font-bold text-sm hover:bg-[#0EA5E9] hover:text-white transition" data-category="administration">
-                Administration
-            </button>
-            <button class="category-tab bg-gray-200 text-gray-700 px-6 py-2 rounded-full font-bold text-sm hover:bg-[#0EA5E9] hover:text-white transition" data-category="pastoral">
-                Pastoral
-            </button>
-            <button class="category-tab bg-gray-200 text-gray-700 px-6 py-2 rounded-full font-bold text-sm hover:bg-[#0EA5E9] hover:text-white transition" data-category="internships">
-                Internships
-            </button>
-        </div>
-        
-        <!-- Current Job Openings -->
-        <div class="mb-12">
-            <h2 class="text-xl sm:text-2xl font-bold font-serif text-[#1E3A5F] mb-6">Current Job Openings</h2>
-            <div class="w-16 h-1 bg-[#0EA5E9] rounded-full mb-6"></div>
+        <!-- No Vacancies Message -->
+        <div class="bg-gray-50 rounded-2xl shadow-md p-12 text-center max-w-3xl mx-auto mb-12">
+            <div class="text-6xl text-[#0EA5E9]/30 mb-4">
+                <i class="fas fa-briefcase"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-[#1E3A5F] mb-3">No Vacancies at the Moment</h3>
+            <p class="text-gray-500 text-lg mb-2">There are currently no employment, internship, or volunteer opportunities available.</p>
+            <p class="text-gray-400 text-sm">Please check back later for new vacancies from the Diocese of Mzuzu.</p>
             
-            <div class="space-y-4">
-                
-                <!-- Job Opening 1 - Schools -->
-                <div class="vacancy-item bg-gray-50 rounded-2xl p-6 border-l-4 border-[#0EA5E9] hover:shadow-lg transition" data-category="schools">
-                    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3">
-                        <div>
-                            <div class="flex items-center gap-2 mb-1">
-                                <span class="text-xs bg-[#0EA5E9]/10 text-[#0EA5E9] px-2 py-0.5 rounded-full font-semibold">Schools</span>
-                                <span class="text-xs bg-green-100 text-green-700 px-2 py-0.5 rounded-full font-semibold">Active</span>
-                            </div>
-                            <h3 class="text-lg font-bold text-[#1E3A5F]">Secondary School Teacher - Mathematics</h3>
-                            <p class="text-sm text-gray-500">St. Peter's Secondary School, Mzuzu</p>
-                            <p class="text-sm text-gray-500">Deadline: August 30, 2026</p>
-                        </div>
-                        <a href="#" class="bg-[#0EA5E9] text-white px-6 py-2 rounded-lg font-semibold text-sm hover:bg-[#0284C7] transition whitespace-nowrap">
-                            View Details
-                        </a>
-                    </div>
+            <!-- Decorative elements -->
+            <div class="mt-6 pt-6 border-t border-gray-200">
+                <div class="flex justify-center gap-4 text-gray-300">
+                    <i class="fas fa-school text-xl"></i>
+                    <i class="fas fa-hospital text-xl"></i>
+                    <i class="fas fa-users text-xl"></i>
+                    <i class="fas fa-file-signature text-xl"></i>
                 </div>
-                
-                <!-- Job Opening 2 - Healthcare -->
-                <div class="vacancy-item bg-gray-50 rounded-2xl p-6 border-l-4 border-[#1E3A5F] hover:shadow-lg transition" data-category="healthcare">
-                    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3">
-                        <div>
-                            <div class="flex items-center gap-2 mb-1">
-                                <span class="text-xs bg-[#1E3A5F]/10 text-[#1E3A5F] px-2 py-0.5 rounded-full font-semibold">Healthcare</span>
-                                <span class="text-xs bg-green-100 text-green-700 px-2 py-0.5 rounded-full font-semibold">Active</span>
-                            </div>
-                            <h3 class="text-lg font-bold text-[#1E3A5F]">Clinical Officer</h3>
-                            <p class="text-sm text-gray-500">St. John's Hospital, Nkhata Bay</p>
-                            <p class="text-sm text-gray-500">Deadline: August 25, 2026</p>
-                        </div>
-                        <a href="#" class="bg-[#0EA5E9] text-white px-6 py-2 rounded-lg font-semibold text-sm hover:bg-[#0284C7] transition whitespace-nowrap">
-                            View Details
-                        </a>
-                    </div>
-                </div>
-                
-                <!-- Job Opening 3 - Administration -->
-                <div class="vacancy-item bg-gray-50 rounded-2xl p-6 border-l-4 border-[#0EA5E9] hover:shadow-lg transition" data-category="administration">
-                    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3">
-                        <div>
-                            <div class="flex items-center gap-2 mb-1">
-                                <span class="text-xs bg-[#0EA5E9]/10 text-[#0EA5E9] px-2 py-0.5 rounded-full font-semibold">Administration</span>
-                                <span class="text-xs bg-green-100 text-green-700 px-2 py-0.5 rounded-full font-semibold">Active</span>
-                            </div>
-                            <h3 class="text-lg font-bold text-[#1E3A5F]">Finance Officer</h3>
-                            <p class="text-sm text-gray-500">Diocesan Finance Office, Mzuzu</p>
-                            <p class="text-sm text-gray-500">Deadline: September 5, 2026</p>
-                        </div>
-                        <a href="#" class="bg-[#0EA5E9] text-white px-6 py-2 rounded-lg font-semibold text-sm hover:bg-[#0284C7] transition whitespace-nowrap">
-                            View Details
-                        </a>
-                    </div>
-                </div>
-                
-                <!-- Job Opening 4 - Pastoral -->
-                <div class="vacancy-item bg-gray-50 rounded-2xl p-6 border-l-4 border-[#1E3A5F] hover:shadow-lg transition" data-category="pastoral">
-                    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3">
-                        <div>
-                            <div class="flex items-center gap-2 mb-1">
-                                <span class="text-xs bg-[#1E3A5F]/10 text-[#1E3A5F] px-2 py-0.5 rounded-full font-semibold">Pastoral</span>
-                                <span class="text-xs bg-green-100 text-green-700 px-2 py-0.5 rounded-full font-semibold">Active</span>
-                            </div>
-                            <h3 class="text-lg font-bold text-[#1E3A5F]">Youth Coordinator</h3>
-                            <p class="text-sm text-gray-500">Pastoral Directorate, Mzuzu</p>
-                            <p class="text-sm text-gray-500">Deadline: September 10, 2026</p>
-                        </div>
-                        <a href="#" class="bg-[#0EA5E9] text-white px-6 py-2 rounded-lg font-semibold text-sm hover:bg-[#0284C7] transition whitespace-nowrap">
-                            View Details
-                        </a>
-                    </div>
-                </div>
-                
-                <!-- Job Opening 5 - Internship -->
-                <div class="vacancy-item bg-gray-50 rounded-2xl p-6 border-l-4 border-[#0EA5E9] hover:shadow-lg transition" data-category="internships">
-                    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3">
-                        <div>
-                            <div class="flex items-center gap-2 mb-1">
-                                <span class="text-xs bg-yellow-100 text-yellow-700 px-2 py-0.5 rounded-full font-semibold">Internship</span>
-                                <span class="text-xs bg-green-100 text-green-700 px-2 py-0.5 rounded-full font-semibold">Active</span>
-                            </div>
-                            <h3 class="text-lg font-bold text-[#1E3A5F]">Communications Intern</h3>
-                            <p class="text-sm text-gray-500">Diocesan Communications Office, Mzuzu</p>
-                            <p class="text-sm text-gray-500">Deadline: September 15, 2026</p>
-                        </div>
-                        <a href="#" class="bg-[#0EA5E9] text-white px-6 py-2 rounded-lg font-semibold text-sm hover:bg-[#0284C7] transition whitespace-nowrap">
-                            View Details
-                        </a>
-                    </div>
-                </div>
-                
-                <!-- Job Opening 6 - Volunteer -->
-                <div class="vacancy-item bg-gray-50 rounded-2xl p-6 border-l-4 border-[#1E3A5F] hover:shadow-lg transition" data-category="pastoral">
-                    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3">
-                        <div>
-                            <div class="flex items-center gap-2 mb-1">
-                                <span class="text-xs bg-purple-100 text-purple-700 px-2 py-0.5 rounded-full font-semibold">Volunteer</span>
-                                <span class="text-xs bg-green-100 text-green-700 px-2 py-0.5 rounded-full font-semibold">Active</span>
-                            </div>
-                            <h3 class="text-lg font-bold text-[#1E3A5F]">Youth Ministry Volunteer</h3>
-                            <p class="text-sm text-gray-500">Pastoral Directorate, Mzuzu</p>
-                            <p class="text-sm text-gray-500">Deadline: September 20, 2026</p>
-                        </div>
-                        <a href="#" class="bg-[#0EA5E9] text-white px-6 py-2 rounded-lg font-semibold text-sm hover:bg-[#0284C7] transition whitespace-nowrap">
-                            View Details
-                        </a>
-                    </div>
-                </div>
-                
             </div>
         </div>
         
@@ -196,31 +74,9 @@
                     <li>Updated Curriculum Vitae (CV)</li>
                     <li>Copies of academic and professional certificates</li>
                     <li>Three reference letters (one from a parish priest or religious leader)</li>
-                    <li>Application form (download below)</li>
                 </ul>
                 <p><span class="font-semibold text-[#1E3A5F]">3.</span> Submit your application by the deadline stated in the job posting.</p>
                 <p><span class="font-semibold text-[#1E3A5F]">4.</span> Shortlisted candidates will be contacted for interviews.</p>
-            </div>
-            
-            <!-- Downloadable Forms -->
-            <div class="mt-6">
-                <h4 class="font-semibold text-[#1E3A5F] mb-3">Download Application Forms</h4>
-                <div class="flex flex-col sm:flex-row gap-3">
-                    <a href="#" class="flex items-center gap-3 bg-white p-3 rounded-lg hover:shadow-md transition border border-gray-200">
-                        <i class="fas fa-file-pdf text-red-500 text-lg"></i>
-                        <span class="text-sm text-gray-700">Application Form (PDF)</span>
-                        <span class="text-xs text-[#0EA5E9] font-medium flex items-center gap-1 ml-auto">
-                            <i class="fas fa-download"></i> Download
-                        </span>
-                    </a>
-                    <a href="#" class="flex items-center gap-3 bg-white p-3 rounded-lg hover:shadow-md transition border border-gray-200">
-                        <i class="fas fa-file-word text-blue-500 text-lg"></i>
-                        <span class="text-sm text-gray-700">Application Form (Word)</span>
-                        <span class="text-xs text-[#0EA5E9] font-medium flex items-center gap-1 ml-auto">
-                            <i class="fas fa-download"></i> Download
-                        </span>
-                    </a>
-                </div>
             </div>
         </div>
         
@@ -298,38 +154,5 @@
         
     </div>
 </section>
-
-<script>
-    // ─── Category Filtering ─────────────────────────────────────────────────────
-    
-    const tabs = document.querySelectorAll('.category-tab');
-    const items = document.querySelectorAll('.vacancy-item');
-    
-    tabs.forEach(tab => {
-        tab.addEventListener('click', function() {
-            // Remove active class from all tabs
-            tabs.forEach(t => {
-                t.classList.remove('active', 'bg-[#0EA5E9]', 'text-white');
-                t.classList.add('bg-gray-200', 'text-gray-700');
-            });
-            
-            // Add active class to clicked tab
-            this.classList.add('active', 'bg-[#0EA5E9]', 'text-white');
-            this.classList.remove('bg-gray-200', 'text-gray-700');
-            
-            // Get selected category
-            const selectedCategory = this.getAttribute('data-category');
-            
-            // Filter items
-            items.forEach(item => {
-                if (selectedCategory === 'all' || item.getAttribute('data-category') === selectedCategory) {
-                    item.style.display = 'block';
-                } else {
-                    item.style.display = 'none';
-                }
-            });
-        });
-    });
-</script>
 
 @endsection

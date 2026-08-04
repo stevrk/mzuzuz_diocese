@@ -323,6 +323,7 @@
     </div>
 </section>
 <!-- Latest News & Announcements Section -->
+<!-- News & Announcements Section -->
 <section class="py-16 md:py-20 bg-gradient-to-b from-gray-100 to-gray-200">
     <div class="max-w-7xl mx-auto px-5">
         
@@ -340,155 +341,19 @@
             </p>
         </div>
         
-        <!-- Two Column Layout: Announcements List (Left) + News Cards (Right) -->
-        <div class="grid lg:grid-cols-3 gap-8">
-            
-            <!-- Left Column: Announcements List -->
-            <div class="lg:col-span-1">
-                <div class="bg-white rounded-2xl shadow-md p-6 sticky top-24">
-                    <div class="border-b border-gray-200 pb-4 mb-4">
-                        <h3 class="font-bold text-xl text-[#1E3A5F]">Announcements</h3>
-                    </div>
-                    
-                    <div class="space-y-4">
-                        <!-- Announcement 1 -->
-                        <div class="pb-4 border-b border-gray-100 hover:bg-gray-50 p-3 rounded-lg transition cursor-pointer">
-                            <div>
-                                <p class="font-semibold text-gray-800">Sunday Mass Schedule Updated</p>
-                                <p class="text-xs text-gray-400 mt-1">March 12, 2026</p>
-                                <p class="text-xs text-gray-500 mt-1">New Mass times effective April 1st across all parishes.</p>
-                            </div>
-                        </div>
-                        
-                        <!-- Announcement 2 -->
-                        <div class="pb-4 border-b border-gray-100 hover:bg-gray-50 p-3 rounded-lg transition cursor-pointer">
-                            <div>
-                                <p class="font-semibold text-gray-800">Lenten Charity Drive</p>
-                                <p class="text-xs text-gray-400 mt-1">March 10, 2026</p>
-                                <p class="text-xs text-gray-500 mt-1">Join our annual Lenten charity drive supporting the needy.</p>
-                            </div>
-                        </div>
-                        
-                        <!-- Announcement 3 -->
-                        <div class="pb-4 border-b border-gray-100 hover:bg-gray-50 p-3 rounded-lg transition cursor-pointer">
-                            <div>
-                                <p class="font-semibold text-gray-800">Catholic Youth Conference</p>
-                                <p class="text-xs text-gray-400 mt-1">March 8, 2026</p>
-                                <p class="text-xs text-gray-500 mt-1">Registration now open for the annual youth conference.</p>
-                            </div>
-                        </div>
-                        
-                        <!-- Announcement 4 -->
-                        
-                        <!-- Announcement 5 -->
-                        <div class="hover:bg-gray-50 p-3 rounded-lg transition cursor-pointer">
-                            <div>
-                                <p class="font-semibold text-gray-800">Free Medical Camp</p>
-                                <p class="text-xs text-gray-400 mt-1">March 1, 2026</p>
-                                <p class="text-xs text-gray-500 mt-1">Free health checkup camp at St. John's Hospital on April 10th.</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- View All Announcements Button -->
-                    <div class="mt-6 pt-4 border-t border-gray-200">
-                        <a href="#" class="block text-center text-[#0EA5E9] font-semibold text-sm hover:underline">
-                            View All Announcements <i class="fas fa-arrow-right ml-1"></i>
-                        </a>
-                    </div>
-                </div>
+        <!-- No Content Message -->
+        <div class="bg-white rounded-2xl shadow-md p-12 text-center max-w-3xl mx-auto">
+            <div class="text-6xl text-[#0EA5E9]/30 mb-4">
+                <i class="fas fa-inbox"></i>
             </div>
-            
-            <!-- Right Column: News Cards (All 3 in one row) -->
-            <div class="lg:col-span-2">
-                <div class="grid md:grid-cols-3 gap-6">
-                    
-                    <!-- News Card 1 - Mass -->
-                    <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
-                        <div class="relative overflow-hidden h-48">
-                            <img src="{{ asset('images/news/news1.jpg') }}"
-                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-                                 alt="Mass Celebration">
-                            
-                        </div>
-                        <div class="p-4">
-                            <div class="flex items-center gap-3 text-xs text-gray-400 mb-2">
-                                <span><i class="far fa-calendar-alt mr-1"></i> March 15, 2026</span>
-                            </div>
-                            <h3 class="font-bold text-md text-[#1E3A5F] mb-2 group-hover:text-[#0EA5E9] transition">
-                                Annual Diocesan Mass Celebration
-                            </h3>
-                            <p class="text-gray-500 text-xs leading-relaxed">
-                                Join us for the annual diocesan mass celebration at St. Peter's Cathedral.
-                            </p>
-                            <a href="#" class="inline-flex items-center mt-3 text-[#0EA5E9] font-semibold text-xs hover:gap-2 transition-all">
-                                Read More <i class="fas fa-arrow-right ml-1"></i>
-                            </a>
-                        </div>
-                    </div>
-                    
-                    <!-- News Card 2 - Official Opening -->
-                    <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
-                        <div class="relative overflow-hidden h-48">
-                            <img src="{{ asset('images/news/news2.jpg') }}"
-                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-                                 alt="Official Opening Ceremony">
-                            
-                        </div>
-                        <div class="p-4">
-                            <div class="flex items-center gap-3 text-xs text-gray-400 mb-2">
-                                <span><i class="far fa-calendar-alt mr-1"></i> March 10, 2026</span>
-                            </div>
-                            <h3 class="font-bold text-md text-[#1E3A5F] mb-2 group-hover:text-[#0EA5E9] transition">
-                                New Pastoral Centre Opens
-                            </h3>
-                            <p class="text-gray-500 text-xs leading-relaxed">
-                                The Archbishop officially inaugurated the new Pastoral Centre.
-                            </p>
-                            <a href="#" class="inline-flex items-center mt-3 text-[#0EA5E9] font-semibold text-xs hover:gap-2 transition-all">
-                                Read More <i class="fas fa-arrow-right ml-1"></i>
-                            </a>
-                        </div>
-                    </div>
-                    
-                    <!-- News Card 3 - Baptism -->
-                    <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
-                        <div class="relative overflow-hidden h-48">
-                            <img src="{{ asset('images/news/news3.jpg') }}"
-                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-                                 alt="Baptism Ceremony">
-                          
-                        </div>
-                        <div class="p-4">
-                            <div class="flex items-center gap-3 text-xs text-gray-400 mb-2">
-                                <span><i class="far fa-calendar-alt mr-1"></i> March 5, 2026</span>
-                            </div>
-                            <h3 class="font-bold text-md text-[#1E3A5F] mb-2 group-hover:text-[#0EA5E9] transition">
-                                Joyful Baptism Ceremony
-                            </h3>
-                            <p class="text-gray-500 text-xs leading-relaxed">
-                                Over 50 children received the Sacrament of Baptism at St. Peter's Cathedral.
-                            </p>
-                            <a href="#" class="inline-flex items-center mt-3 text-[#0EA5E9] font-semibold text-xs hover:gap-2 transition-all">
-                                Read More <i class="fas fa-arrow-right ml-1"></i>
-                            </a>
-                        </div>
-                    </div>
-                    
-                </div>
-                
-                <!-- View All News Button -->
-                <div class="text-center mt-8">
-                    <a href="#" class="inline-flex items-center bg-[#0EA5E9] text-white px-8 py-3 rounded-full font-bold hover:bg-[#0284C7] transition shadow-md gap-2">
-                        View All News <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-            </div>
-            
+            <h3 class="text-2xl font-bold text-[#1E3A5F] mb-3">No News or Announcements</h3>
+            <p class="text-gray-500 text-lg mb-2">There are currently no news, announcements, or events at the moment.</p>
+            <p class="text-gray-400 text-sm">Please check back later for updates from the Diocese of Mzuzu.</p>
         </div>
         
     </div>
 </section>
+
 <!-- Upcoming Events & Celebrations Section -->
 <section class="py-16 md:py-20 bg-gradient-to-br from-[#0EA5E9] to-[#0284C7]">
     <div class="max-w-7xl mx-auto px-5">
@@ -507,125 +372,14 @@
             </p>
         </div>
         
-        <!-- Events Grid -->
-        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            
-            <!-- EVENT CARD 1 - WITH PHOTO (using carousel1.jpg) -->
-            <div class="bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group">
-                <div class="relative h-56 overflow-hidden">
-                    <img src="{{ asset('images/carousel/carousel1.jpg') }}" 
-                         class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
-                         alt="Mass Celebration">
-                    <div class="absolute top-4 left-4 bg-[#1E3A5F] text-white text-center rounded-xl px-3 py-2 min-w-[70px] shadow-lg">
-                        <div class="text-2xl font-bold leading-none">15</div>
-                        <div class="text-xs uppercase tracking-wide">Mar</div>
-                    </div>
-                    <div class="absolute top-4 right-4 bg-black/60 backdrop-blur-sm text-white text-xs font-bold px-3 py-1.5 rounded-full">
-                        <i class="far fa-clock mr-1"></i> 9:00 AM
-                    </div>
-                </div>
-                <div class="p-5">
-                    <h3 class="font-bold text-xl text-[#1E3A5F] mb-2 group-hover:text-[#0EA5E9] transition">
-                        Priestly Ordination Mass
-                    </h3>
-                    <div class="flex items-center gap-3 text-sm text-gray-500 mb-3">
-                        <span><i class="fas fa-map-marker-alt text-[#0EA5E9]"></i> St. Peter's Cathedral</span>
-                    </div>
-                    <p class="text-gray-500 text-sm leading-relaxed mb-4">
-                        Join us for the ordination of new priests to serve in the Diocese of Mzuzu. All parishioners are warmly invited.
-                    </p>
-                    <div class="flex items-center justify-between pt-3 border-t border-gray-100">
-                        <span class="text-xs text-gray-400">
-                            <i class="fas fa-users mr-1"></i> All parishioners welcome
-                        </span>
-                        <a href="#" class="bg-[#0EA5E9] text-white px-4 py-2 rounded-lg font-semibold text-sm hover:bg-[#0284C7] transition">
-                            Details
-                        </a>
-                    </div>
-                </div>
+        <!-- No Events Message -->
+        <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-12 text-center max-w-3xl mx-auto border border-white/20">
+            <div class="text-6xl text-white/40 mb-4">
+                <i class="fas fa-calendar-times"></i>
             </div>
-            
-            <!-- EVENT CARD 2 - WITH PHOTO (using carousel2.jpg) -->
-            <div class="bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group">
-                <div class="relative h-56 overflow-hidden">
-                    <img src="{{ asset('images/carousel/carousel2.jpg') }}" 
-                         class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
-                         alt="Youth Gathering">
-                    <div class="absolute top-4 left-4 bg-[#1E3A5F] text-white text-center rounded-xl px-3 py-2 min-w-[70px] shadow-lg">
-                        <div class="text-2xl font-bold leading-none">22</div>
-                        <div class="text-xs uppercase tracking-wide">Mar</div>
-                    </div>
-                    <div class="absolute top-4 right-4 bg-black/60 backdrop-blur-sm text-white text-xs font-bold px-3 py-1.5 rounded-full">
-                        <i class="far fa-clock mr-1"></i> 10:00 AM
-                    </div>
-                </div>
-                <div class="p-5">
-                    <h3 class="font-bold text-xl text-[#1E3A5F] mb-2 group-hover:text-[#0EA5E9] transition">
-                        Diocesan Youth Gathering
-                    </h3>
-                    <div class="flex items-center gap-3 text-sm text-gray-500 mb-3">
-                        <span><i class="fas fa-map-marker-alt text-[#0EA5E9]"></i> Pastoral Centre, Mzuzu</span>
-                    </div>
-                    <p class="text-gray-500 text-sm leading-relaxed mb-4">
-                        Annual youth gathering featuring talks, worship, fellowship, and leadership training for ages 15-35.
-                    </p>
-                    <div class="flex items-center justify-between pt-3 border-t border-gray-100">
-                        <span class="text-xs text-gray-400">
-                            <i class="fas fa-users mr-1"></i> Ages 15-35
-                        </span>
-                        <a href="#" class="bg-[#0EA5E9] text-white px-4 py-2 rounded-lg font-semibold text-sm hover:bg-[#0284C7] transition">
-                            Details
-                        </a>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- EVENT CARD 3 - WITHOUT PHOTO (Icon placeholder) -->
-            <div class="bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-[#0EA5E9]">
-                <div class="p-6">
-                    <!-- Icon Placeholder instead of image -->
-                    <div class="w-full h-40 bg-gradient-to-br from-[#0EA5E9]/10 to-[#0EA5E9]/20 rounded-2xl flex items-center justify-center mb-4">
-                        <i class="fas fa-chalkboard-user text-6xl text-[#0EA5E9]"></i>
-                    </div>
-                    
-                    <!-- Date and Time Row -->
-                    <div class="flex items-center justify-between mb-4">
-                        <div class="bg-[#1E3A5F] text-white text-center rounded-xl px-4 py-2 min-w-[80px]">
-                            <div class="text-2xl font-bold leading-none">5</div>
-                            <div class="text-xs uppercase tracking-wide">Apr</div>
-                        </div>
-                        <div class="bg-gray-100 text-gray-600 text-xs font-bold px-3 py-1.5 rounded-full">
-                            <i class="far fa-clock mr-1"></i> 8:00 AM
-                        </div>
-                    </div>
-                    
-                    <h3 class="font-bold text-xl text-[#1E3A5F] mb-2">
-                        Education Conference
-                    </h3>
-                    <div class="flex items-center gap-3 text-sm text-gray-500 mb-3">
-                        <span><i class="fas fa-map-marker-alt text-[#0EA5E9]"></i> Catholic University, Mzuzu</span>
-                    </div>
-                    <p class="text-gray-500 text-sm leading-relaxed mb-4">
-                        Conference for educators, administrators, and stakeholders in Catholic education. Join us for a day of learning and collaboration.
-                    </p>
-                    <div class="flex items-center justify-between pt-3 border-t border-gray-100">
-                        <span class="text-xs text-gray-400">
-                            <i class="fas fa-chalkboard-user mr-1"></i> Educators & Leaders
-                        </span>
-                        <a href="#" class="bg-[#0EA5E9] text-white px-4 py-2 rounded-lg font-semibold text-sm hover:bg-[#0284C7] transition">
-                            Details
-                        </a>
-                    </div>
-                </div>
-            </div>
-            
-        </div>
-        
-        <!-- View All Events Button -->
-        <div class="text-center mt-12">
-            <a href="#" class="inline-flex items-center bg-white text-[#0EA5E9] px-8 py-3 rounded-full font-bold hover:bg-gray-100 transition shadow-md gap-2">
-                View All Events <i class="fas fa-arrow-right"></i>
-            </a>
+            <h3 class="text-2xl font-bold text-white mb-3">No Upcoming Events</h3>
+            <p class="text-white/80 text-lg mb-2">There are currently no events or celebrations scheduled at the moment.</p>
+            <p class="text-white/60 text-sm">Please check back later for upcoming events from the Diocese of Mzuzu.</p>
         </div>
         
     </div>

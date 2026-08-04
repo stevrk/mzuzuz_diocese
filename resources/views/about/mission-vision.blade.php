@@ -19,27 +19,30 @@
             </p>
         </div>
         
+        <!-- Vision Section -->
+        <div class="mb-16 bg-[#1E3A5F]/5 rounded-2xl p-8 md:p-10 border-l-4 border-[#1E3A5F]">
+            <h2 class="text-3xl font-bold font-serif text-[#1E3A5F] mb-4">Our Vision</h2>
+            <p class="text-gray-600 leading-relaxed text-lg italic">
+                "A thriving Catholic community witnessing Christ and transforming lives."
+            </p>
+        </div>
+        
         <!-- Mission Section -->
         <div class="mb-16 bg-[#0EA5E9]/5 rounded-2xl p-8 md:p-10 border-l-4 border-[#0EA5E9]">
             <h2 class="text-3xl font-bold font-serif text-[#1E3A5F] mb-4">Our Mission</h2>
             <p class="text-gray-600 leading-relaxed text-lg">
-                The Catholic Diocese of Mzuzu is committed to proclaiming the Gospel of Jesus Christ, 
-                nurturing the faith of the people, and promoting integral human development through 
-                evangelization, education, healthcare, and social services. We strive to be a vibrant 
-                community of faith that reaches out to all people, especially the poor and marginalized, 
-                with love, compassion, and justice.
+                To evangelize, boldly proclaim the Gospel, empower, and serve communities through pastoral ministry and social development initiatives rooted in Christian values and local realities for good discipleship of Jesus Christ and stewardship of God's creation.
+            </p>
+            <p class="text-gray-600 leading-relaxed text-lg mt-4">
+                The Diocese of Mzuzu is a united family of Christians.
             </p>
         </div>
         
-        <!-- Vision Section -->
-        <div class="mb-16 bg-[#1E3A5F]/5 rounded-2xl p-8 md:p-10 border-l-4 border-[#1E3A5F]">
-            <h2 class="text-3xl font-bold font-serif text-[#1E3A5F] mb-4">Our Vision</h2>
+        <!-- Diocesan Goal -->
+        <div class="mb-16 bg-[#0EA5E9]/10 rounded-2xl p-8 md:p-10 border-l-4 border-[#0EA5E9]">
+            <h2 class="text-3xl font-bold font-serif text-[#1E3A5F] mb-4">Diocesan Goal</h2>
             <p class="text-gray-600 leading-relaxed text-lg">
-                We envision a Diocese where every Catholic is empowered to live out their faith actively, 
-                where parishes are vibrant centers of worship and community life, and where the Church 
-                is a beacon of hope and transformation in northern Malawi. We aspire to build a society 
-                grounded in the values of justice, peace, and love, where every person is treated with 
-                dignity and respect.
+                To build a vibrant, self-sustaining, and mission-driven Diocese that promotes holistic evangelization, social transformation, and integral development of individuals, families and communities by <strong>December 2030</strong>.
             </p>
         </div>
         
@@ -50,56 +53,69 @@
                 
                 <div class="text-center p-4 bg-white rounded-xl shadow-sm hover:shadow-md transition">
                     <div class="w-12 h-12 bg-[#0EA5E9]/10 rounded-full flex items-center justify-center mx-auto mb-3">
-                        <i class="fas fa-cross text-[#0EA5E9] text-xl"></i>
+                        <i class="fas fa-bible text-[#0EA5E9] text-xl"></i>
                     </div>
-                    <h4 class="font-bold text-[#1E3A5F]">Faith</h4>
-                    <p class="text-gray-500 text-sm mt-1">Rooted in the Gospel and the teachings of the Catholic Church</p>
+                    <h4 class="font-bold text-[#1E3A5F]">Pastoral & Evangelization</h4>
+                    <p class="text-gray-500 text-sm mt-1">Commitment to Gospel teaching, Sacraments, and Church mission</p>
+                </div>
+                
+                <div class="text-center p-4 bg-white rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-[#0EA5E9]/10 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <i class="fas fa-user text-[#0EA5E9] text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-[#1E3A5F]">Respect for Human Dignity</h4>
+                    <p class="text-gray-500 text-sm mt-1">Recognizing the inherent worth of every person, regardless of background or status</p>
                 </div>
                 
                 <div class="text-center p-4 bg-white rounded-xl shadow-sm hover:shadow-md transition">
                     <div class="w-12 h-12 bg-[#0EA5E9]/10 rounded-full flex items-center justify-center mx-auto mb-3">
                         <i class="fas fa-hand-holding-heart text-[#0EA5E9] text-xl"></i>
                     </div>
-                    <h4 class="font-bold text-[#1E3A5F]">Service</h4>
-                    <p class="text-gray-500 text-sm mt-1">Committed to serving God's people with love and compassion</p>
+                    <h4 class="font-bold text-[#1E3A5F]">Stewardship & Accountability</h4>
+                    <p class="text-gray-500 text-sm mt-1">Managing Church resources responsibly and stewardship of decisions and commitments for long-term mission growth</p>
                 </div>
                 
                 <div class="text-center p-4 bg-white rounded-xl shadow-sm hover:shadow-md transition">
                     <div class="w-12 h-12 bg-[#0EA5E9]/10 rounded-full flex items-center justify-center mx-auto mb-3">
-                        <i class="fas fa-balance-scale text-[#0EA5E9] text-xl"></i>
+                        <i class="fas fa-handshake text-[#0EA5E9] text-xl"></i>
                     </div>
-                    <h4 class="font-bold text-[#1E3A5F]">Justice</h4>
-                    <p class="text-gray-500 text-sm mt-1">Promoting fairness, equality, and dignity for all people</p>
+                    <h4 class="font-bold text-[#1E3A5F]">Partnership & Collaboration</h4>
+                    <p class="text-gray-500 text-sm mt-1">Working with parishes, communities, government, and stakeholders for lasting impact</p>
                 </div>
                 
                 <div class="text-center p-4 bg-white rounded-xl shadow-sm hover:shadow-md transition">
                     <div class="w-12 h-12 bg-[#0EA5E9]/10 rounded-full flex items-center justify-center mx-auto mb-3">
-                        <i class="fas fa-graduation-cap text-[#0EA5E9] text-xl"></i>
+                        <i class="fas fa-users text-[#0EA5E9] text-xl"></i>
                     </div>
-                    <h4 class="font-bold text-[#1E3A5F]">Excellence</h4>
-                    <p class="text-gray-500 text-sm mt-1">Striving for quality in education, healthcare, and all services</p>
+                    <h4 class="font-bold text-[#1E3A5F]">Inclusiveness & Equity</h4>
+                    <p class="text-gray-500 text-sm mt-1">Empowering communities to take part in decisions and lead local solutions, promoting fairness, gender equality, and protection of vulnerable groups</p>
                 </div>
                 
                 <div class="text-center p-4 bg-white rounded-xl shadow-sm hover:shadow-md transition">
                     <div class="w-12 h-12 bg-[#0EA5E9]/10 rounded-full flex items-center justify-center mx-auto mb-3">
-                        <i class="fas fa-hands-helping text-[#0EA5E9] text-xl"></i>
+                        <i class="fas fa-heart text-[#0EA5E9] text-xl"></i>
                     </div>
-                    <h4 class="font-bold text-[#1E3A5F]">Community</h4>
-                    <p class="text-gray-500 text-sm mt-1">Building strong, inclusive, and supportive faith communities</p>
+                    <h4 class="font-bold text-[#1E3A5F]">Service & Compassion</h4>
+                    <p class="text-gray-500 text-sm mt-1">Serving communities inspired by Christ's example with empathy, kindness, and a preferential option for the poor</p>
                 </div>
                 
                 <div class="text-center p-4 bg-white rounded-xl shadow-sm hover:shadow-md transition">
                     <div class="w-12 h-12 bg-[#0EA5E9]/10 rounded-full flex items-center justify-center mx-auto mb-3">
-                        <i class="fas fa-leaf text-[#0EA5E9] text-xl"></i>
+                        <i class="fas fa-briefcase text-[#0EA5E9] text-xl"></i>
                     </div>
-                    <h4 class="font-bold text-[#1E3A5F]">Stewardship</h4>
-                    <p class="text-gray-500 text-sm mt-1">Caring for God's creation and using resources responsibly</p>
+                    <h4 class="font-bold text-[#1E3A5F]">Professionalism</h4>
+                    <p class="text-gray-500 text-sm mt-1">Maintaining competence, discipline, and ethical practice</p>
                 </div>
                 
             </div>
         </div>
         
-       
+        <!-- Back Button -->
+        <div class="mt-10 text-center">
+            <a href="{{ route('home') }}" class="inline-flex items-center text-[#0EA5E9] font-semibold hover:text-[#0284C7] transition">
+                <i class="fas fa-arrow-left mr-2"></i> Back to Home
+            </a>
+        </div>
         
     </div>
 </section>

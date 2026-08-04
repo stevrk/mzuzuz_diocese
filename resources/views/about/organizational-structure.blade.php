@@ -122,73 +122,7 @@
             </div>
         </div>
         
-        <!-- Deaneries Section -->
-        <div class="mt-16 bg-gray-50 rounded-2xl p-8 md:p-10">
-            <h3 class="text-2xl font-bold font-serif text-[#1E3A5F] mb-6 text-center">Deaneries & Parishes</h3>
-            <p class="text-gray-600 text-center mb-8">
-                The Diocese is organized into three deaneries, each overseeing multiple parishes:
-            </p>
-            
-            <div class="grid md:grid-cols-3 gap-6">
-                
-                <!-- Northern Deanery -->
-                <div class="bg-white rounded-xl p-6 shadow-sm">
-                    <div class="flex items-center gap-3 mb-4">
-                        <div class="w-10 h-10 bg-[#0EA5E9]/10 rounded-full flex items-center justify-center">
-                            <i class="fas fa-church text-[#0EA5E9]"></i>
-                        </div>
-                        <h4 class="font-bold text-[#1E3A5F]">Northern Deanery</h4>
-                    </div>
-                    <ul class="space-y-1 text-sm text-gray-500">
-                        <li>• St. Denis Parish, Rumphi</li>
-                        <li>• St. John's Parish, Mzambazi</li>
-                        <li>• Mpherembe Parish</li>
-                    </ul>
-                </div>
-                
-                <!-- Central Deanery -->
-                <div class="bg-white rounded-xl p-6 shadow-sm">
-                    <div class="flex items-center gap-3 mb-4">
-                        <div class="w-10 h-10 bg-[#1E3A5F]/10 rounded-full flex items-center justify-center">
-                            <i class="fas fa-church text-[#1E3A5F]"></i>
-                        </div>
-                        <h4 class="font-bold text-[#1E3A5F]">Central Deanery</h4>
-                    </div>
-                    <ul class="space-y-1 text-sm text-gray-500">
-                        <li>• St. Peter's Cathedral Parish</li>
-                        <li>• St. Alphonsus Rodriguez Parish, Masasa</li>
-                        <li>• St. Albert the Great Parish</li>
-                        <li>• St. Martin de Porres Parish, Chizani</li>
-                        <li>• St. Thomas the Apostle Parish</li>
-                        <li>• St. Padre Pio Parish</li>
-                        <li>• St. Joseph's Parish, Nkhata Bay</li>
-                        <li>• St. Mary's Parish, Kasitu</li>
-                        <li>• St. Augustine Parish, Bwengu</li>
-                        <li>• St. Michael's Parish, Ekwendeni</li>
-                    </ul>
-                </div>
-                
-                <!-- Southern Deanery -->
-                <div class="bg-white rounded-xl p-6 shadow-sm">
-                    <div class="flex items-center gap-3 mb-4">
-                        <div class="w-10 h-10 bg-[#0EA5E9]/10 rounded-full flex items-center justify-center">
-                            <i class="fas fa-church text-[#0EA5E9]"></i>
-                        </div>
-                        <h4 class="font-bold text-[#1E3A5F]">Southern Deanery</h4>
-                    </div>
-                    <ul class="space-y-1 text-sm text-gray-500">
-                        <li>• St. Thérèse of the Child Jesus Parish, Katete</li>
-                        <li>• St. Paul's Parish</li>
-                        <li>• Utatu Woyera Parish</li>
-                        <li>• St. Monica Parish, Embangweni</li>
-                        <li>• St. Francis de Sales Parish, Edingeni</li>
-                        <li>• Holy Cross Parish, Nkhamenya</li>
-                        <li>• Holy Family Parish, Bowe</li>
-                    </ul>
-                </div>
-                
-            </div>
-        </div>
+        
         
        
         
