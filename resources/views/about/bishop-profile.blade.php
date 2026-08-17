@@ -8,13 +8,6 @@
 <section class="py-16 md:py-20 bg-white">
     <div class="max-w-5xl mx-auto px-5">
         
-        <!-- Bishop's Image -->
-        <div class="mb-12 rounded-2xl overflow-hidden shadow-2xl flex justify-center">
-            <img src="{{ asset('images/archbishop.png') }}" 
-                alt="Bishop Yohane Suzgo Nyirenda" 
-                class="w-full max-w-md md:max-w-lg h-64 md:h-[400px] object-cover object-top">
-        </div>
-        
         <!-- Page Title -->
         <div class="mb-12 text-center">
             <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-serif text-[#1E3A5F] mb-4">
@@ -22,154 +15,145 @@
             </h1>
             <div class="w-24 h-1 bg-[#0EA5E9] mx-auto rounded-full"></div>
             <p class="mt-4 text-sm sm:text-base md:text-lg text-gray-500 max-w-2xl mx-auto">
-                Meet the shepherd of the Catholic Diocese of Mzuzu
+                Meet the shepherds of the Catholic Diocese of Mzuzu
             </p>
         </div>
         
-        <!-- Bishop's Name & Title -->
-        <div class="text-center mb-10">
-            <h2 class="text-3xl md:text-4xl font-bold font-serif text-[#1E3A5F]">
-                Most Rev. Yohane Suzgo Nyirenda
-            </h2>
-            <p class="text-lg text-[#0EA5E9] font-semibold mt-2">Bishop of Mzuzu</p>
-        </div>
-        
-        <!-- Biography -->
-        <div class="mb-12">
-            <h3 class="text-2xl font-bold font-serif text-[#1E3A5F] mb-4">Biography</h3>
-            <div class="w-16 h-1 bg-[#0EA5E9] rounded-full mb-6"></div>
+        <!-- Current Bishop -->
+        <div class="mb-16">
+            <div class="flex justify-center mb-6">
+                <div class="w-48 h-48 rounded-lg overflow-hidden shadow-lg">
+                    <img src="{{ asset('images/archbishop.png') }}" 
+                         alt="Bishop Yohane Suzgo Nyirenda" 
+                         class="w-full h-full object-cover"
+                         onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-full h-full bg-[#0EA5E9] flex items-center justify-center text-4xl font-bold text-white\'>BN</div>'">
+                </div>
+            </div>
+            <div class="text-center mb-6">
+                <h2 class="text-3xl md:text-4xl font-bold font-serif text-[#1E3A5F]">
+                    Rt Rev. Yohane Suzgo Nyirenda
+                </h2>
+                <p class="text-lg text-[#0EA5E9] font-semibold mt-2">Bishop of Mzuzu</p>
+                <p class="text-sm text-gray-500 mt-1">Appointed: 1st April 2025 | Installed: 3rd May 2025</p>
+            </div>
             
-            <div class="space-y-4 text-gray-600 leading-relaxed">
-                <p>
-                    Most Rev. Yohane Suzgo Nyirenda is the Bishop of the Catholic Diocese of Mzuzu. 
-                    He was appointed [insert date of appointment] and was ordained as Bishop on [insert date].
+            <div class="bg-[#0EA5E9]/5 rounded-2xl p-8 border-l-4 border-[#0EA5E9]">
+                <h3 class="text-xl font-bold font-serif text-[#1E3A5F] mb-3">Biography</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    The Local Ordinary of the Diocese is His Lordship <strong>Yohane Suzgo Nyirenda</strong>, born on 
+                    <strong>20th June 1976</strong> at Wozi in Mzimba District. He was ordained a priest on 
+                    <strong>19th July 2008</strong> for the Catholic Diocese of Mzuzu by Rt. Rev. Joseph Mukasa Zuza.
                 </p>
-                <p>
-                    [Insert detailed biography here: Early life, education, priestly ordination, previous assignments, 
-                    and journey to becoming Bishop of Mzuzu]
+                <p class="text-gray-600 leading-relaxed mt-4">
+                    As a priest he served in different roles and capacities such as parochial vicar, parish priest, 
+                    member of the College of Consultors, member of the Diocesan Tribunal, Vocations Director and 
+                    Rector of Christ the King Formation Centre (Rumphi) and later on of Katsina Formation Centre (Dedza).
                 </p>
-                <p>
-                    Bishop Nyirenda is known for his commitment to [insert key characteristics: pastoral care, 
-                    social justice, youth empowerment, education, etc.]. He is a dedicated shepherd who leads 
-                    with humility, wisdom, and a deep love for God's people.
+                <p class="text-gray-600 leading-relaxed mt-4">
+                    On <strong>5th May 2023</strong>, Pope Francis appointed Monsignor Yohane S. Nyirenda as 
+                    Auxiliary Bishop of Mzuzu Diocese (Titular Bishop of Catrum) and was ordained bishop on 
+                    <strong>5th August 2023</strong>.
+                </p>
+                <p class="text-gray-600 leading-relaxed mt-4">
+                    On <strong>1st April 2025</strong>, the Holy Father, Pope Francis appointed him Bishop of Mzuzu 
+                    and was installed on <strong>3rd May 2025</strong> at Mzuzu Stadium (St. Peter's Cathedral Parish). 
+                    He succeeded His Lordship John A. Ryan who retired on 1st April 2025.
                 </p>
             </div>
         </div>
         
-        <!-- Pastoral Priorities -->
+        <!-- Emeritus Bishop -->
+        <div class="mb-16">
+            <div class="flex justify-center mb-6">
+                <div class="w-48 h-48 rounded-lg overflow-hidden shadow-lg bg-gray-200 flex items-center justify-center">
+                    <span class="text-4xl font-bold text-gray-500">JR</span>
+                </div>
+            </div>
+            <div class="text-center mb-6">
+                <h2 class="text-3xl md:text-4xl font-bold font-serif text-[#1E3A5F]">
+                    Rt Rev. John Alphonsus Ryan
+                </h2>
+                <p class="text-lg text-gray-500 font-semibold mt-2">Bishop Emeritus</p>
+                <p class="text-sm text-gray-500 mt-1">Born: 27th February 1952 | Resigned: 1st April 2025</p>
+            </div>
+            
+            <div class="bg-gray-50 rounded-2xl p-8 border-l-4 border-gray-400">
+                <h3 class="text-xl font-bold font-serif text-[#1E3A5F] mb-3">Biography</h3>
+                <p class="text-gray-600 leading-relaxed">
+                    Bishop John Alphonsus Ryan, born <strong>27th February 1952</strong> at Tipperary, 
+                    Archdiocese of Cashel-Emily in Ireland, is the Bishop Emeritus of Mzuzu Diocese.
+                </p>
+                <p class="text-gray-600 leading-relaxed mt-4">
+                    He was ordained a priest of St. Patrick's Missionary Society on <strong>18th June 1978</strong> 
+                    at Holy Cross Abbey, Tipperary, Archdiocese of Cashel-Emily in Ireland.
+                </p>
+                <p class="text-gray-600 leading-relaxed mt-4">
+                    On <strong>26th April 2016</strong> he was appointed Bishop of Mzuzu and was consequently 
+                    ordained bishop on <strong>27th August 2016</strong> at Mzuzu Stadium (St. Peter's Cathedral Parish).
+                </p>
+                <p class="text-gray-600 leading-relaxed mt-4">
+                    He resigned as Bishop of Mzuzu on <strong>1st April 2025</strong>. He was appointed as 
+                    Apostolic Administrator of Mzuzu Diocese until <strong>3rd May 2025</strong>.
+                </p>
+                <p class="text-gray-600 leading-relaxed mt-4">
+                    He is the principal consecrator of Bishop Yohane Suzgo Nyirenda (2023) and 
+                    Bishop Vincent Fredrick Mwakhwawa (2024).
+                </p>
+            </div>
+        </div>
+        
+        <!-- Clergy Directorate -->
         <div class="mb-12">
-            <h3 class="text-2xl font-bold font-serif text-[#1E3A5F] mb-4">Pastoral Priorities</h3>
-            <div class="w-16 h-1 bg-[#0EA5E9] rounded-full mb-6"></div>
-            <p class="text-gray-600 leading-relaxed mb-8">
-                Under the leadership of Bishop Nyirenda, the Diocese of Mzuzu has identified several pastoral 
-                priorities that guide its mission and ministry:
-            </p>
+            <h3 class="text-2xl font-bold font-serif text-[#1E3A5F] mb-6 text-center">Clergy Directorate</h3>
+            <div class="w-24 h-1 bg-[#0EA5E9] mx-auto rounded-full mb-8"></div>
             
             <div class="grid md:grid-cols-2 gap-6">
                 
-                <!-- Priority 1 -->
-                <div class="bg-gray-50 rounded-2xl p-6 hover:shadow-lg transition border-l-4 border-[#0EA5E9]">
-                    <div class="flex items-center gap-3 mb-3">
-                        <div class="w-10 h-10 bg-[#0EA5E9]/10 rounded-full flex items-center justify-center">
-                            <i class="fas fa-praying-hands text-[#0EA5E9]"></i>
-                        </div>
-                        <h4 class="font-bold text-[#1E3A5F]">Evangelization</h4>
+                <!-- Vicar General -->
+                <div class="bg-gray-50 rounded-2xl p-6 text-center border-t-4 border-[#1E3A5F]">
+                    <div class="w-20 h-20 rounded-full bg-[#1E3A5F]/10 flex items-center justify-center mx-auto mb-3">
+                        <i class="fas fa-user text-[#1E3A5F] text-2xl"></i>
                     </div>
-                    <p class="text-gray-500 text-sm">
-                        Strengthening the proclamation of the Gospel through preaching, catechesis, 
-                        and the witness of Christian life. Renewing the Church's commitment to spreading 
-                        the Good News to all people.
-                    </p>
+                    <h4 class="font-bold text-[#1E3A5F] text-lg">Vicar General</h4>
+                    <p class="text-gray-600">Very Rev Fr John Isaac Katumbi</p>
                 </div>
                 
-                <!-- Priority 2 -->
-                <div class="bg-gray-50 rounded-2xl p-6 hover:shadow-lg transition border-l-4 border-[#1E3A5F]">
-                    <div class="flex items-center gap-3 mb-3">
-                        <div class="w-10 h-10 bg-[#1E3A5F]/10 rounded-full flex items-center justify-center">
-                            <i class="fas fa-users text-[#1E3A5F]"></i>
-                        </div>
-                        <h4 class="font-bold text-[#1E3A5F]">Youth Empowerment</h4>
+                <!-- Judicial Vicar -->
+                <div class="bg-gray-50 rounded-2xl p-6 text-center border-t-4 border-[#0EA5E9]">
+                    <div class="w-20 h-20 bg-[#0EA5E9]/10 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <i class="fas fa-gavel text-[#0EA5E9] text-2xl"></i>
                     </div>
-                    <p class="text-gray-500 text-sm">
-                        Investing in the youth of the Diocese through education, leadership formation, 
-                        and faith development. Creating opportunities for young people to grow as disciples 
-                        and leaders in the Church.
-                    </p>
+                    <h4 class="font-bold text-[#1E3A5F] text-lg">Judicial Vicar</h4>
+                    <p class="text-gray-600">Rev Fr Daniel Chasowa Kamanga JCD</p>
                 </div>
                 
-                <!-- Priority 3 -->
-                <div class="bg-gray-50 rounded-2xl p-6 hover:shadow-lg transition border-l-4 border-[#0EA5E9]">
-                    <div class="flex items-center gap-3 mb-3">
-                        <div class="w-10 h-10 bg-[#0EA5E9]/10 rounded-full flex items-center justify-center">
-                            <i class="fas fa-hand-holding-heart text-[#0EA5E9]"></i>
-                        </div>
-                        <h4 class="font-bold text-[#1E3A5F]">Social Outreach</h4>
+                <!-- Chancellor -->
+                <div class="bg-gray-50 rounded-2xl p-6 text-center border-t-4 border-[#1E3A5F]">
+                    <div class="w-20 h-20 bg-[#1E3A5F]/10 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <i class="fas fa-file-alt text-[#1E3A5F] text-2xl"></i>
                     </div>
-                    <p class="text-gray-500 text-sm">
-                        Serving the poor, marginalized, and vulnerable through healthcare, education, 
-                        and community development programs. Living the Gospel through acts of charity and justice.
-                    </p>
+                    <h4 class="font-bold text-[#1E3A5F] text-lg">Chancellor</h4>
+                    <p class="text-gray-600">Fr Philip Nkunika</p>
                 </div>
                 
-                <!-- Priority 4 -->
-                <div class="bg-gray-50 rounded-2xl p-6 hover:shadow-lg transition border-l-4 border-[#1E3A5F]">
-                    <div class="flex items-center gap-3 mb-3">
-                        <div class="w-10 h-10 bg-[#1E3A5F]/10 rounded-full flex items-center justify-center">
-                            <i class="fas fa-church text-[#1E3A5F]"></i>
-                        </div>
-                        <h4 class="font-bold text-[#1E3A5F]">Parish Renewal</h4>
+                <!-- Pastoral Secretary -->
+                <div class="bg-gray-50 rounded-2xl p-6 text-center border-t-4 border-[#0EA5E9]">
+                    <div class="w-20 h-20 bg-[#0EA5E9]/10 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <i class="fas fa-praying-hands text-[#0EA5E9] text-2xl"></i>
                     </div>
-                    <p class="text-gray-500 text-sm">
-                        Strengthening parish communities as centers of worship, fellowship, and service. 
-                        Supporting parish priests and lay leaders in their pastoral ministry.
-                    </p>
-                </div>
-                
-                <!-- Priority 5 -->
-                <div class="bg-gray-50 rounded-2xl p-6 hover:shadow-lg transition border-l-4 border-[#0EA5E9]">
-                    <div class="flex items-center gap-3 mb-3">
-                        <div class="w-10 h-10 bg-[#0EA5E9]/10 rounded-full flex items-center justify-center">
-                            <i class="fas fa-graduation-cap text-[#0EA5E9]"></i>
-                        </div>
-                        <h4 class="font-bold text-[#1E3A5F]">Catholic Education</h4>
-                    </div>
-                    <p class="text-gray-500 text-sm">
-                        Promoting quality Catholic education that integrates faith and learning. 
-                        Supporting schools, colleges, and formation programs that nurture the whole person.
-                    </p>
-                </div>
-                
-                <!-- Priority 6 -->
-                <div class="bg-gray-50 rounded-2xl p-6 hover:shadow-lg transition border-l-4 border-[#1E3A5F]">
-                    <div class="flex items-center gap-3 mb-3">
-                        <div class="w-10 h-10 bg-[#1E3A5F]/10 rounded-full flex items-center justify-center">
-                            <i class="fas fa-leaf text-[#1E3A5F]"></i>
-                        </div>
-                        <h4 class="font-bold text-[#1E3A5F]">Care for Creation</h4>
-                    </div>
-                    <p class="text-gray-500 text-sm">
-                        Responding to the call of Pope Francis in Laudato Si' to care for our common home. 
-                        Promoting environmental stewardship and sustainable development.
-                    </p>
+                    <h4 class="font-bold text-[#1E3A5F] text-lg">Pastoral Secretary</h4>
+                    <p class="text-gray-600">Rev Fr Raymond Mwale</p>
                 </div>
                 
             </div>
         </div>
         
-        <!-- Quote Section -->
-        <div class="mt-16 bg-[#0EA5E9]/5 rounded-2xl p-8 md:p-10 border-l-4 border-[#0EA5E9]">
-            <div class="flex items-start gap-4">
-                <div class="text-5xl text-[#0EA5E9] font-serif leading-none">"</div>
-                <div>
-                    <p class="text-lg md:text-xl text-[#1E3A5F] italic leading-relaxed">
-                        We are called to walk together in faith, serving one another with love and humility. 
-                        May the Lord guide our steps as we journey as one family in the Diocese of Mzuzu.
-                    </p>
-                    <p class="mt-4 font-bold text-[#1E3A5F]">— Bishop Yohane Suzgo Nyirenda</p>
-                </div>
-            </div>
+        <!-- Back Button -->
+        <div class="mt-10 text-center">
+            <a href="{{ route('home') }}" class="inline-flex items-center text-[#0EA5E9] font-semibold hover:text-[#0284C7] transition">
+                <i class="fas fa-arrow-left mr-2"></i> Back to Home
+            </a>
         </div>
-      
         
     </div>
 </section>

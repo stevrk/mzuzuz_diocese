@@ -64,27 +64,23 @@
         </div>
         
         <!-- Quick Facts -->
-        <div class="mt-16 bg-gray-50 rounded-2xl p-8 md:p-10">
-            <h3 class="text-2xl font-bold font-serif text-[#1E3A5F] mb-6 text-center">Quick Facts</h3>
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="text-center">
-                    <div class="text-4xl font-bold text-[#0EA5E9]">1947</div>
-                    <p class="text-gray-500 text-sm mt-1">Prefecture Apostolic Established</p>
-                </div>
-                <div class="text-center">
-                    <div class="text-4xl font-bold text-[#0EA5E9]">1961</div>
-                    <p class="text-gray-500 text-sm mt-1">Elevated to a Diocese</p>
-                </div>
-                <div class="text-center">
-                    <div class="text-4xl font-bold text-[#0EA5E9]">22</div>
-                    <p class="text-gray-500 text-sm mt-1">Parishes</p>
-                </div>
-                <div class="text-center">
-                    <div class="text-4xl font-bold text-[#0EA5E9]">3</div>
-                    <p class="text-gray-500 text-sm mt-1">Directorates</p>
-                </div>
-            </div>
+<div class="mt-16 bg-gray-50 rounded-2xl p-8 md:p-10">
+    <h3 class="text-2xl font-bold font-serif text-[#1E3A5F] mb-6 text-center">Quick Facts</h3>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="text-center">
+            <div class="text-4xl font-bold text-[#0EA5E9]">22+</div>
+            <p class="text-gray-500 text-sm mt-1">Parishes</p>
         </div>
+        <div class="text-center">
+            <div class="text-4xl font-bold text-[#0EA5E9]">757,865+</div>
+            <p class="text-gray-500 text-sm mt-1">Catholics</p>
+        </div>
+        <div class="text-center">
+            <div class="text-4xl font-bold text-[#0EA5E9]">286+</div>
+            <p class="text-gray-500 text-sm mt-1">Catholic Institutions</p>
+        </div>
+    </div>
+</div>
         
        
     </div>
