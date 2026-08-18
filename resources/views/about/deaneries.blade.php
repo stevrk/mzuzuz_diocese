@@ -272,20 +272,11 @@
                 <p class="text-sm text-gray-400 italic">"Go therefore and make disciples of all nations." — Matthew 28:19</p>
             </div>
             
-            <!-- View All Parishes Button -->
-            <div class="text-center mt-8">
-                <a href="#" class="inline-flex items-center bg-[#0EA5E9] text-white px-8 py-3 rounded-full font-bold hover:bg-[#0284C7] transition shadow-md gap-2">
-                    <i class="fas fa-church mr-2"></i> View Parish Details
-                </a>
-            </div>
+            
         </div>
         
         <!-- Back Button -->
-        <div class="mt-10 text-center">
-            <a href="{{ route('home') }}" class="inline-flex items-center text-[#0EA5E9] font-semibold hover:text-[#0284C7] transition">
-                <i class="fas fa-arrow-left mr-2"></i> Back to Home
-            </a>
-        </div>
+       
         
     </div>
 </section>

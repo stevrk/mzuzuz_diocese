@@ -64,43 +64,47 @@
         
         <!-- Emeritus Bishop -->
         <div class="mb-16">
-            <div class="flex justify-center mb-6">
-                <div class="w-48 h-48 rounded-lg overflow-hidden shadow-lg bg-gray-200 flex items-center justify-center">
-                    <span class="text-4xl font-bold text-gray-500">JR</span>
-                </div>
-            </div>
-            <div class="text-center mb-6">
-                <h2 class="text-3xl md:text-4xl font-bold font-serif text-[#1E3A5F]">
-                    Rt Rev. John Alphonsus Ryan
-                </h2>
-                <p class="text-lg text-gray-500 font-semibold mt-2">Bishop Emeritus</p>
-                <p class="text-sm text-gray-500 mt-1">Born: 27th February 1952 | Resigned: 1st April 2025</p>
-            </div>
-            
-            <div class="bg-gray-50 rounded-2xl p-8 border-l-4 border-gray-400">
-                <h3 class="text-xl font-bold font-serif text-[#1E3A5F] mb-3">Biography</h3>
-                <p class="text-gray-600 leading-relaxed">
-                    Bishop John Alphonsus Ryan, born <strong>27th February 1952</strong> at Tipperary, 
-                    Archdiocese of Cashel-Emily in Ireland, is the Bishop Emeritus of Mzuzu Diocese.
-                </p>
-                <p class="text-gray-600 leading-relaxed mt-4">
-                    He was ordained a priest of St. Patrick's Missionary Society on <strong>18th June 1978</strong> 
-                    at Holy Cross Abbey, Tipperary, Archdiocese of Cashel-Emily in Ireland.
-                </p>
-                <p class="text-gray-600 leading-relaxed mt-4">
-                    On <strong>26th April 2016</strong> he was appointed Bishop of Mzuzu and was consequently 
-                    ordained bishop on <strong>27th August 2016</strong> at Mzuzu Stadium (St. Peter's Cathedral Parish).
-                </p>
-                <p class="text-gray-600 leading-relaxed mt-4">
-                    He resigned as Bishop of Mzuzu on <strong>1st April 2025</strong>. He was appointed as 
-                    Apostolic Administrator of Mzuzu Diocese until <strong>3rd May 2025</strong>.
-                </p>
-                <p class="text-gray-600 leading-relaxed mt-4">
-                    He is the principal consecrator of Bishop Yohane Suzgo Nyirenda (2023) and 
-                    Bishop Vincent Fredrick Mwakhwawa (2024).
-                </p>
-            </div>
+    <div class="flex justify-center mb-6">
+        <div class="w-48 h-48 rounded-lg overflow-hidden shadow-lg bg-gray-200 flex items-center justify-center">
+            <img src="{{ asset('images/curia/bishop ryan.jpeg') }}" 
+                 alt="Bishop John Alphonsus Ryan" 
+                 class="w-full h-full object-cover"
+                 onerror="this.style.display='none'; this.parentElement.innerHTML='<span class=\'text-4xl font-bold text-gray-500\'>JR</span>'">
         </div>
+    </div>
+    <div class="text-center mb-6">
+        <h2 class="text-3xl md:text-4xl font-bold font-serif text-[#1E3A5F]">
+            Rt Rev. John Alphonsus Ryan
+        </h2>
+        <p class="text-lg text-gray-500 font-semibold mt-2">Bishop Emeritus</p>
+        <p class="text-sm text-gray-500 mt-1">Born: 27th February 1952 | Resigned: 1st April 2025</p>
+    </div>
+    
+    <div class="bg-gray-50 rounded-2xl p-8 border-l-4 border-gray-400">
+        <h3 class="text-xl font-bold font-serif text-[#1E3A5F] mb-3">Biography</h3>
+        <p class="text-gray-600 leading-relaxed">
+            Bishop John Alphonsus Ryan, born <strong>27th February 1952</strong> at Tipperary, 
+            Archdiocese of Cashel-Emily in Ireland, is the Bishop Emeritus of Mzuzu Diocese.
+        </p>
+        <p class="text-gray-600 leading-relaxed mt-4">
+            He was ordained a priest of St. Patrick's Missionary Society on <strong>18th June 1978</strong> 
+            at Holy Cross Abbey, Tipperary, Archdiocese of Cashel-Emily in Ireland.
+        </p>
+        <p class="text-gray-600 leading-relaxed mt-4">
+            On <strong>26th April 2016</strong> he was appointed Bishop of Mzuzu and was consequently 
+            ordained bishop on <strong>27th August 2016</strong> at Mzuzu Stadium (St. Peter's Cathedral Parish).
+        </p>
+        <p class="text-gray-600 leading-relaxed mt-4">
+            He resigned as Bishop of Mzuzu on <strong>1st April 2025</strong>. He was appointed as 
+            Apostolic Administrator of Mzuzu Diocese until <strong>3rd May 2025</strong>.
+        </p>
+        <p class="text-gray-600 leading-relaxed mt-4">
+            He is the principal consecrator of Bishop Yohane Suzgo Nyirenda (2023) and 
+            Bishop Vincent Fredrick Mwakhwawa (2024).
+        </p>
+    </div>
+</div>
+        
         
         <!-- Clergy Directorate -->
         <div class="mb-12">
@@ -148,12 +152,6 @@
             </div>
         </div>
         
-        <!-- Back Button -->
-        <div class="mt-10 text-center">
-            <a href="{{ route('home') }}" class="inline-flex items-center text-[#0EA5E9] font-semibold hover:text-[#0284C7] transition">
-                <i class="fas fa-arrow-left mr-2"></i> Back to Home
-            </a>
-        </div>
         
     </div>
 </section>

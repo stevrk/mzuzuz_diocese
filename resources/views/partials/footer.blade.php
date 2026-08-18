@@ -81,7 +81,7 @@
                     </li>
                     <li class="flex items-center gap-3 text-sm text-gray-300">
                         <i class="fas fa-envelope text-[#0EA5E9]"></i>
-                        <span>info@mzuzudiocese.org</span>
+                        <span> @mzuzudiocese.mw</span>
                     </li>
                 </ul>
                 

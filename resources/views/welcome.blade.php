@@ -238,6 +238,94 @@
     }
 </style>
 
+
+
+
+<!-- Bishop's Welcome Section -->
+<section class="py-16 md:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-5">
+        
+        <!-- Section Header / Title on Top (Centered) -->
+        <div class="text-center mb-12">
+            <span class="text-[#0EA5E9] font-semibold tracking-wide text-sm uppercase">
+                <i class="fas fa-cross mr-2"></i> Message from the Bishop
+            </span>
+            
+            <h2 class="text-3xl md:text-4xl font-bold mt-3 font-serif text-[#1E3A5F]">
+                Welcome to <span class="text-[#0EA5E9]">Mzuzu diocese</span>
+            </h2>
+            
+            <div class="w-20 h-1 bg-[#0EA5E9] mt-4 rounded-full mx-auto"></div>
+        </div>
+        
+        <!-- Image and Message Side by Side on Large Screens -->
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            
+            <!-- Bishop's Image - Left Column (Much Larger on Desktop) -->
+            <div class="fade-up flex justify-center lg:justify-end">
+                <div class="relative inline-block">
+                    <div class="absolute -top-8 -left-8 w-48 h-48 bg-[#0EA5E9]/10 rounded-full"></div>
+                    <div class="absolute -bottom-8 -right-8 w-40 h-40 bg-[#0EA5E9]/10 rounded-full"></div>
+                    
+                    <img src="{{ asset('images/archbishop.png') }}"
+                         class="rounded-2xl shadow-2xl w-80 md:w-[450px] lg:w-[500px] h-auto object-cover relative z-10 border-4 border-white"
+                         alt="Archbishop of Mzuzu">
+                </div>
+            </div>
+            
+            <!-- Welcome Message - Right Column -->
+            <div class="fade-up text-left">
+    
+    <p class="text-gray-600 leading-relaxed text-center">
+        Dear brothers and sisters in Christ,
+    </p>
+    
+    <p class="mt-3 text-gray-600 leading-relaxed text-center">
+        It is with great joy and humble gratitude that I warmly welcome you to the <span class="font-semibold">Roman Catholic Diocese of Mzuzu</span>. 
+        We are a living and vibrant family of faith, united in Christ and committed to proclaiming the Gospel,
+        serving God's people, and fostering spiritual and social transformation in our communities.
+    </p>
+    
+    <p class="mt-3 text-gray-600 leading-relaxed text-center">
+        In our <span class="font-semibold">Diocese</span>, the Church is present through our parishes, institutions, clergy, religious men and women, 
+        and the lay faithful who together continue the mission of Christ in Northern Malawi. We strive to live out the
+        values of faith, hope, and love in all that we do.
+    </p>
+    
+    <p class="mt-3 text-gray-600 leading-relaxed text-center">
+        Whether you are a member of our local Church, a visitor, or someone seeking to deepen your understanding of the Catholic faith, 
+        I invite you to journey with us. May you find spiritual nourishment, encouragement, and a sense of belonging within our diocesan family.
+    </p>
+    
+    <p class="mt-3 text-gray-600 leading-relaxed text-center">
+        May Almighty God bless you abundantly, and may Our Lady, Mother of the Church, continue to intercede for and guide our <span class="font-semibold">Diocese of Mzuzu</span>.
+    </p>
+
+    <div class="mt-6">
+        <p class="font-bold text-[#1E3A5F] text-lg text-center">
+            Rt. Rev. Yohane Suzgo Nyirenda
+        </p>
+        <p class="text-gray-500 text-sm text-center">
+            Bishop of Mzuzu
+        </p>
+    </div>
+
+    <!-- Optional Button -->
+    <!--
+    <a href="#"
+       class="inline-flex items-center mt-6 bg-[#0EA5E9] text-white px-6 py-3 rounded-lg font-bold hover:bg-[#0284C7] transition shadow-md">
+        Read Full Message
+        <i class="fas fa-arrow-right ml-2"></i>
+    </a>
+    -->
+    
+</div>
+            
+            
+        </div>
+        
+    </div>
+</section>
 <!-- Daily Spiritual Nourishment Section -->
 <section class="py-16 md:py-20 bg-[#1E3A5F]">
     <div class="max-w-7xl mx-auto px-5">
@@ -361,95 +449,57 @@
         
     </div>
 </section>
-
-
-<!-- Bishop's Welcome Section -->
-<section class="py-16 md:py-20 bg-white">
+<!-- Diocese at a Glance Section -->
+<section class="py-12 md:py-16 bg-gradient-to-br from-[#0EA5E9] to-[#0284C7]">
     <div class="max-w-7xl mx-auto px-5">
         
-        <!-- Section Header / Title on Top (Centered) -->
-        <div class="text-center mb-12">
-            <span class="text-[#0EA5E9] font-semibold tracking-wide text-sm uppercase">
-                <i class="fas fa-cross mr-2"></i> Message from the Bishop
+        <!-- Section Header -->
+        <div class="text-center mb-10">
+            <span class="text-white/80 font-semibold tracking-wide text-sm uppercase">
+                <i class="fas fa-church mr-2"></i> Quick Overview
             </span>
-            
-            <h2 class="text-3xl md:text-4xl font-bold mt-3 font-serif text-[#1E3A5F]">
-                Welcome to <span class="text-[#0EA5E9]">Mzuzu diocese</span>
+            <h2 class="text-3xl md:text-4xl font-bold mt-2 font-serif text-white">
+                Diocese at a Glance
             </h2>
-            
-            <div class="w-20 h-1 bg-[#0EA5E9] mt-4 rounded-full mx-auto"></div>
+            <div class="w-20 h-1 bg-white/50 mx-auto mt-4 rounded-full"></div>
         </div>
         
-        <!-- Image and Message Side by Side on Large Screens -->
-        <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <!-- Stats Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             
-            <!-- Bishop's Image - Left Column (Much Larger on Desktop) -->
-            <div class="fade-up flex justify-center lg:justify-end">
-                <div class="relative inline-block">
-                    <div class="absolute -top-8 -left-8 w-48 h-48 bg-[#0EA5E9]/10 rounded-full"></div>
-                    <div class="absolute -bottom-8 -right-8 w-40 h-40 bg-[#0EA5E9]/10 rounded-full"></div>
-                    
-                    <img src="{{ asset('images/archbishop.png') }}"
-                         class="rounded-2xl shadow-2xl w-80 md:w-[450px] lg:w-[500px] h-auto object-cover relative z-10 border-4 border-white"
-                         alt="Archbishop of Mzuzu">
-                </div>
+            <!-- Parishes -->
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300 group">
+                <div class="text-4xl md:text-5xl font-bold text-white mb-2">20+</div>
+                <p class="text-white/80 text-sm font-medium">Parishes</p>
+                <div class="w-12 h-0.5 bg-white/30 mx-auto mt-3 group-hover:w-16 transition-all duration-300"></div>
             </div>
             
-            <!-- Welcome Message - Right Column -->
-            <div class="fade-up text-left">
-    
-    <p class="text-gray-600 leading-relaxed text-center">
-        Dear brothers and sisters in Christ,
-    </p>
-    
-    <p class="mt-3 text-gray-600 leading-relaxed text-center">
-        It is with great joy and humble gratitude that I warmly welcome you to the <span class="font-semibold">Roman Catholic Diocese of Mzuzu</span>. 
-        We are a living and vibrant family of faith, united in Christ and committed to proclaiming the Gospel,
-        serving God's people, and fostering spiritual and social transformation in our communities.
-    </p>
-    
-    <p class="mt-3 text-gray-600 leading-relaxed text-center">
-        In our <span class="font-semibold">Diocese</span>, the Church is present through our parishes, institutions, clergy, religious men and women, 
-        and the lay faithful who together continue the mission of Christ in Northern Malawi. We strive to live out the
-        values of faith, hope, and love in all that we do.
-    </p>
-    
-    <p class="mt-3 text-gray-600 leading-relaxed text-center">
-        Whether you are a member of our local Church, a visitor, or someone seeking to deepen your understanding of the Catholic faith, 
-        I invite you to journey with us. May you find spiritual nourishment, encouragement, and a sense of belonging within our diocesan family.
-    </p>
-    
-    <p class="mt-3 text-gray-600 leading-relaxed text-center">
-        May Almighty God bless you abundantly, and may Our Lady, Mother of the Church, continue to intercede for and guide our <span class="font-semibold">Diocese of Mzuzu</span>.
-    </p>
-
-    <div class="mt-6">
-        <p class="font-bold text-[#1E3A5F] text-lg text-center">
-            Rt. Rev. Yohane Suzgo Nyirenda
-        </p>
-        <p class="text-gray-500 text-sm text-center">
-            Bishop of Mzuzu
-        </p>
-    </div>
-
-    <!-- Optional Button -->
-    <!--
-    <a href="#"
-       class="inline-flex items-center mt-6 bg-[#0EA5E9] text-white px-6 py-3 rounded-lg font-bold hover:bg-[#0284C7] transition shadow-md">
-        Read Full Message
-        <i class="fas fa-arrow-right ml-2"></i>
-    </a>
-    -->
-    
-</div>
+            <!-- Priests -->
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300 group">
+                <div class="text-4xl md:text-5xl font-bold text-white mb-2">60+</div>
+                <p class="text-white/80 text-sm font-medium">Priests</p>
+                <div class="w-12 h-0.5 bg-white/30 mx-auto mt-3 group-hover:w-16 transition-all duration-300"></div>
+            </div>
             
+            <!-- Catholics -->
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300 group">
+                <div class="text-4xl md:text-5xl font-bold text-white mb-2">700,000+</div>
+                <p class="text-white/80 text-sm font-medium">Catholics</p>
+                <div class="w-12 h-0.5 bg-white/30 mx-auto mt-3 group-hover:w-16 transition-all duration-300"></div>
+            </div>
+            
+            <!-- Institutions -->
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300 group">
+                <div class="text-4xl md:text-5xl font-bold text-white mb-2">200+</div>
+                <p class="text-white/80 text-sm font-medium">Institutions</p>
+                <div class="w-12 h-0.5 bg-white/30 mx-auto mt-3 group-hover:w-16 transition-all duration-300"></div>
+            </div>
             
         </div>
         
     </div>
 </section>
 <!-- Latest News & Announcements Section -->
-<!-- News & Announcements Section -->
 <section class="py-16 md:py-20 bg-gradient-to-b from-gray-100 to-gray-200">
     <div class="max-w-7xl mx-auto px-5">
         

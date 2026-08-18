@@ -32,7 +32,7 @@
         <div class="mb-8">
             <div class="bg-[#0EA5E9] text-white rounded-2xl p-6 shadow-lg max-w-2xl mx-auto text-center">
                 <div class="w-48 h-48 rounded-lg mx-auto flex-shrink-0 overflow-hidden bg-white/30 flex items-center justify-center mb-4">
-                    <img src="{{ asset('images/curia/bishop-nyirenda.jpg') }}" 
+                    <img src="{{ asset('images/archbishop.png') }}" 
                          alt="Bishop Yohane Suzgo Nyirenda"
                          class="w-full h-full object-cover"
                          onerror="this.style.display='none'; this.parentElement.innerHTML='<span class=\'text-5xl font-bold text-white\'>BN</span>'">
@@ -48,7 +48,7 @@
             <div class="bg-[#1E3A5F] text-white rounded-2xl p-6 shadow-lg max-w-2xl mx-auto">
                 <div class="text-center">
                     <div class="w-48 h-48 rounded-lg mx-auto flex-shrink-0 overflow-hidden bg-white/20 flex items-center justify-center mb-4">
-                        <img src="{{ asset('images/curia/vicar general.jpeg') }}" 
+                        <img src="{{ asset('images/curia/vgeneral.jpeg') }}" 
                              alt="Fr John Isaac Katumbi"
                              class="w-full h-full object-cover"
                              onerror="this.style.display='none'; this.parentElement.innerHTML='<span class=\'text-5xl font-bold text-white\'>JK</span>'">
