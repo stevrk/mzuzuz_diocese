@@ -74,7 +74,7 @@
             <div class="bg-gray-800 text-white rounded-2xl p-6 shadow-lg max-w-2xl mx-auto">
                 <div class="text-center">
                     <div class="w-48 h-48 rounded-lg mx-auto flex-shrink-0 overflow-hidden bg-white/20 flex items-center justify-center mb-4">
-                        <img src="{{ asset('images/curia/judicial vicar.jpeg') }}" 
+                        <img src="{{ asset('images/curia/daniel chasowa.jpeg') }}" 
                              alt="Fr Daniel Chasowa Kamanga"
                              class="w-full h-full object-cover"
                              onerror="this.style.display='none'; this.parentElement.innerHTML='<span class=\'text-5xl font-bold text-white\'>DK</span>'">
